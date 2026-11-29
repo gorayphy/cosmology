@@ -1,22 +1,22 @@
 ---
 layout: default
 title: "Cosmology Digest"
-date: 2026-11-29T03:19:51.669817+05:30
-summary: "Latest cosmology research and job opportunities for researchers and students."
-run_time_ist: "3:19AM"
+date: 2026-11-29T13:21:19.933483+05:30
+summary: "Latest cosmology news, research, and job opportunities for physicists."
+run_time_ist: "1:21PM"
 ---
 
 <p class="site-link-wrap"><a class="site-link" href="{{ '/' | relative_url }}">Cosmology Brief</a></p>
 
-<h1 class="brief-run">Gemini Summary: 3:19AM</h1>
+<h1 class="brief-run">Gemini Summary: 1:21PM</h1>
 
 <hr class="brief-rule">
 
 <section class="digest-section">
 <h2>Cosmology News</h2>
 <ul class="digest-points">
-<li><p><strong>Topic:</strong> Primordial oscillatory features are searched for using CMB and LSS data, combining Planck PR4 with galaxy clustering from BOSS and eBOSS.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2611.34672v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> Dynamical dark energy is probed with Hyper Suprime-Cam Year 3 cosmic shear, investigating its impact on cosmic expansion history.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2611.34650v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> New analysis of BOSS galaxies and eBOSS quasars combined with Planck data searches for primordial oscillatory features in the early Universe.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2611.34672v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> Hyper Suprime-Cam Year 3 cosmic shear data is used to probe dynamical dark energy, which may explain recent preferences for a time-evolving dark energy equation of state.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2611.34650v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 <li><p><strong>Topic:</strong> The South Pole Telescope has released its clearest map to date of matter distribution in the distant universe, utilizing cosmic microwave background data.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://phys.org/news/2026-11-south-pole-telescope-clearest-distant.html" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
@@ -41,10 +41,10 @@ run_time_ist: "3:19AM"
 <li><a href="https://arxiv.org/abs/2611.33276v1" target="_blank" rel="noopener noreferrer">[N5] Constraining Intergalactic Dust with Supernova Color Evolution: Current Constraints from DES and Forecasts for LSST and Roman</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2611.32861v1" target="_blank" rel="noopener noreferrer">[N6] Lensing ratios as a geometric probe of dark energy in the LSST and Simons Observatory era</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2611.34439v1" target="_blank" rel="noopener noreferrer">[N7] Inverted Pendulum in the Sky: Floquet Stabilization of Cosmological Axions</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2611.34212v1" target="_blank" rel="noopener noreferrer">[N8] Small-scale priors for large-scale cosmology: the case of $b_φ$</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2611.33941v1" target="_blank" rel="noopener noreferrer">[N9] Multiwavelength Analysis of the Merging Cluster RM J121917.6+505432.8: A Three-way Merger in Disguise?</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://phys.org/news/2026-11-dark-puzzle-deepens-nearby-galaxies.html" target="_blank" rel="noopener noreferrer">[N10] The dark matter puzzle deepens: Nearby galaxies challenge cosmic simulations</a> <span>Phys.org Astronomy and Space</span></li>
-<li><a href="https://www.sciencedaily.com/releases/2026/11/261122060346.htm" target="_blank" rel="noopener noreferrer">[N11] Astronomers may have discovered a black hole born before the first stars</a> <span>ScienceDaily Space and Time</span></li>
+<li><a href="https://www.universetoday.com/articles/exploding-microscopic-black-holes-warmed-young-universe" target="_blank" rel="noopener noreferrer">[N8] Exploding Microscopic Black Holes Warmed Young Universe</a> <span>Universe Today</span></li>
+<li><a href="https://arxiv.org/abs/2611.34212v1" target="_blank" rel="noopener noreferrer">[N9] Small-scale priors for large-scale cosmology: the case of $b_φ$</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2611.33941v1" target="_blank" rel="noopener noreferrer">[N10] Multiwavelength Analysis of the Merging Cluster RM J121917.6+505432.8: A Three-way Merger in Disguise?</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://phys.org/news/2026-11-dark-puzzle-deepens-nearby-galaxies.html" target="_blank" rel="noopener noreferrer">[N11] The dark matter puzzle deepens: Nearby galaxies challenge cosmic simulations</a> <span>Phys.org Astronomy and Space</span></li>
 <li><a href="https://arxiv.org/abs/2611.34111v1" target="_blank" rel="noopener noreferrer">[N12] Halo spin-axis correlations in IllustrisTNG: Lagrangian-to-Eulerian separation mapping, baryonic effects, and redshift-space distortions</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2611.33522v1" target="_blank" rel="noopener noreferrer">[N13] No Cluster Left Behind I: Joint Mass Calibration for Dark Energy Survey and South Pole Telescope Clusters</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2611.33363v1" target="_blank" rel="noopener noreferrer">[N14] Toward Automated Strong-Lens Modeling with Agentic Workflows: An Application to Euclid Q1 Lenses</a> <span>arXiv astro-ph.CO</span></li>
