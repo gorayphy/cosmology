@@ -1,59 +1,60 @@
 ---
 layout: default
 title: "Cosmology Digest"
-date: 2026-11-30T03:22:55.546092+05:30
+date: 2026-11-30T14:22:57.584192+05:30
 summary: "Latest research and opportunities in cosmology for researchers and students."
-run_time_ist: "3:22AM"
+run_time_ist: "2:22PM"
 ---
 
 <p class="site-link-wrap"><a class="site-link" href="{{ '/' | relative_url }}">Cosmology Brief</a></p>
 
-<h1 class="brief-run">Gemini Summary: 3:22AM</h1>
+<h1 class="brief-run">Gemini Summary: 2:22PM</h1>
 
 <hr class="brief-rule">
 
 <section class="digest-section">
 <h2>Cosmology News</h2>
 <ul class="digest-points">
-<li><p><strong>Topic:</strong> Primordial oscillatory features are searched for using CMB and LSS data, combining Planck PR4 with galaxy clustering from BOSS and eBOSS quasars.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2611.34672v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> Dynamical dark energy is probed with Hyper Suprime-Cam Year 3 cosmic shear, investigating its preference for a time-evolving equation of state.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2611.34650v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> Tiny black holes could have heated the early universe more quietly than expected, leaving a fainter gravitational-wave trace.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://phys.org/news/2026-11-tiny-black-holes-early-universe.html" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> New calculations suggest tiny black holes evaporating in the early universe may have produced a fainter gravitational-wave signal than previously thought.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://phys.org/news/2026-11-tiny-black-holes-early-universe.html" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> Axion-like particles from cosmic strings are investigated as a potential dark matter candidate, with new bounds derived from cosmological observations.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2611.37611v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> A precise test of the ΛCDM model is performed using updated baryon acoustic oscillation data combined with supernovae and CMB measurements.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2611.37391v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
 <section class="digest-section">
 <h2>Jobs and Fellowships</h2>
 <ul class="digest-points">
-<li><p><strong>Role/program:</strong> PRL Job Vacancies and Fellowships: current cosmology, astrophysics, and physics opportunities page.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.prl.res.in/prl-eng/job_vacancies" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> TIFR Astronomy and Astrophysics Careers: current cosmology, astrophysics, and physics opportunities page.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.tifr.res.in/daa/career.html" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> IUCAA Opportunities: current cosmology, astrophysics, and physics opportunities page.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.iucaa.in/en/opportunities" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> HRI Physics Postdoctoral Fellowships: current cosmology, astrophysics, and physics opportunities page.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.hri.res.in/academics/physics/pdf-fellowships/" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Postdoctoral Research Fellowship in High Energy Phenomenology — Joint Position, Nanjing Normal University and TDLI (Shanghai).</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3230597" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Two Postdoctoral Research Associates in the Neutrino and Nucleon decay Group at Stony Brook University.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3229305" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Postdoctoral Research Associate in Mathematical Physics (Senior Research Associate) at Lancaster University.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3231648" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Postdoctoral Fellowship in Particle Cosmology at UPenn, Philadelphia.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3232706" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> UChicago-Fermilab Tenure-track Assistant Professor Appointment.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3230927" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
 <details class="sources-considered">
 <summary>Sources considered</summary>
 <ul>
-<li><a href="https://arxiv.org/abs/2611.34672v1" target="_blank" rel="noopener noreferrer">[N1] Signals from the early Universe: primordial features from the full-shape analysis of BOSS galaxies and eBOSS quasars in combination with Planck</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2611.34650v1" target="_blank" rel="noopener noreferrer">[N2] Probing Dynamical Dark Energy with Hyper Suprime-Cam Year 3 Cosmic Shear</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2611.34512v1" target="_blank" rel="noopener noreferrer">[N3] A Genetic Algorithm Approach to Reconstructing Scalar-Tensor Lagrangians</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2611.33334v1" target="_blank" rel="noopener noreferrer">[N4] Acoustic Priors from the Latest Cosmic Microwave Background Data</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2611.33276v1" target="_blank" rel="noopener noreferrer">[N5] Constraining Intergalactic Dust with Supernova Color Evolution: Current Constraints from DES and Forecasts for LSST and Roman</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2611.32861v1" target="_blank" rel="noopener noreferrer">[N6] Lensing ratios as a geometric probe of dark energy in the LSST and Simons Observatory era</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://phys.org/news/2026-11-tiny-black-holes-early-universe.html" target="_blank" rel="noopener noreferrer">[N7] Tiny black holes could have heated the early universe more quietly than expected</a> <span>Phys.org Astronomy and Space</span></li>
-<li><a href="https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html" target="_blank" rel="noopener noreferrer">[N8] A distant galaxy may host two supermassive black holes merging into one</a> <span>Phys.org Astronomy and Space</span></li>
-<li><a href="https://arxiv.org/abs/2611.34439v1" target="_blank" rel="noopener noreferrer">[N9] Inverted Pendulum in the Sky: Floquet Stabilization of Cosmological Axions</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://www.universetoday.com/articles/exploding-microscopic-black-holes-warmed-young-universe" target="_blank" rel="noopener noreferrer">[N10] Exploding Microscopic Black Holes Warmed Young Universe</a> <span>Universe Today</span></li>
-<li><a href="https://arxiv.org/abs/2611.34212v1" target="_blank" rel="noopener noreferrer">[N11] Small-scale priors for large-scale cosmology: the case of $b_φ$</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2611.33941v1" target="_blank" rel="noopener noreferrer">[N12] Multiwavelength Analysis of the Merging Cluster RM J121917.6+505432.8: A Three-way Merger in Disguise?</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://phys.org/news/2026-11-dark-puzzle-deepens-nearby-galaxies.html" target="_blank" rel="noopener noreferrer">[N13] The dark matter puzzle deepens: Nearby galaxies challenge cosmic simulations</a> <span>Phys.org Astronomy and Space</span></li>
-<li><a href="https://arxiv.org/abs/2611.34111v1" target="_blank" rel="noopener noreferrer">[N14] Halo spin-axis correlations in IllustrisTNG: Lagrangian-to-Eulerian separation mapping, baryonic effects, and redshift-space distortions</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2611.33522v1" target="_blank" rel="noopener noreferrer">[N15] No Cluster Left Behind I: Joint Mass Calibration for Dark Energy Survey and South Pole Telescope Clusters</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2611.33363v1" target="_blank" rel="noopener noreferrer">[N16] Toward Automated Strong-Lens Modeling with Agentic Workflows: An Application to Euclid Q1 Lenses</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://phys.org/news/2026-11-small-galaxy-giant-dark-core.html" target="_blank" rel="noopener noreferrer">[N17] A small galaxy&#x27;s giant dark matter core challenges the standard cosmological model</a> <span>Phys.org Astronomy and Space</span></li>
-<li><a href="https://arxiv.org/abs/2611.34924v1" target="_blank" rel="noopener noreferrer">[N18] An algebraic quantization of gravity from the null cone</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://phys.org/news/2026-11-south-pole-telescope-clearest-distant.html" target="_blank" rel="noopener noreferrer">[N19] South Pole Telescope releases clearest map ever of matter in the distant universe</a> <span>Phys.org Astronomy and Space</span></li>
-<li><a href="https://phys.org/news/2026-11-webb-farthest-red-dot-universe.html" target="_blank" rel="noopener noreferrer">[N20] Webb discovers farthest &#x27;little red dot&#x27; from universe&#x27;s first 500 million years</a> <span>Phys.org Astronomy and Space</span></li>
+<li><a href="https://arxiv.org/abs/2611.37611v1" target="_blank" rel="noopener noreferrer">[N1] Cosmological Bounds on Free-Streaming Axion-like Particles from Cosmic Strings</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2611.37391v1" target="_blank" rel="noopener noreferrer">[N2] A precise test of the $Λ$CDM cosmology with baryon acoustic oscillations and supernovae</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://phys.org/news/2026-11-tiny-black-holes-early-universe.html" target="_blank" rel="noopener noreferrer">[N3] Tiny black holes could have heated the early universe more quietly than expected</a> <span>Phys.org Astronomy and Space</span></li>
+<li><a href="https://arxiv.org/abs/2611.37678v1" target="_blank" rel="noopener noreferrer">[N4] Constraints on the mass of an axion-like field from parity-violating signal in the ACT DR6 polarization spectra</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2611.37226v1" target="_blank" rel="noopener noreferrer">[N5] Blue dwarf galaxies reveal the mass and environmental dependence of galaxy quenching</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2611.37037v1" target="_blank" rel="noopener noreferrer">[N6] On Avoidance of PBH overproduction in inflation model with modified dispersion relation II: the Peak Theory Approach</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html" target="_blank" rel="noopener noreferrer">[N7] A distant galaxy may host two supermassive black holes merging into one</a> <span>Phys.org Astronomy and Space</span></li>
+<li><a href="https://arxiv.org/abs/2611.37949v1" target="_blank" rel="noopener noreferrer">[N8] Forward-modeled cosmo-astrophysical inference from binary black hole number counts with the Einstein Telescope</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2611.37935v1" target="_blank" rel="noopener noreferrer">[N9] Simulation-based forward modelling of the ACT thermal Sunyaev-Zel&#x27;dovich profile around DESI luminous red galaxies</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2611.37637v1" target="_blank" rel="noopener noreferrer">[N10] Euclid. High signal-to-noise angular power spectrum reconstruction with limited sky coverage</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2611.37441v1" target="_blank" rel="noopener noreferrer">[N11] Topological Inflation from a Modular Symmetry</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2611.36460v1" target="_blank" rel="noopener noreferrer">[N12] Tailoring intrinsic-alignment priors to galaxy demographics for next-generation weak lensing</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2611.36301v1" target="_blank" rel="noopener noreferrer">[N13] Modeling the CMB Optical Depth from Reionization Physics: A Symbolic Regression Approach</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://www.universetoday.com/articles/telescope-weighs-a-65b-solar-mass-early-universe-quasar" target="_blank" rel="noopener noreferrer">[N14] Telescope Weighs a 6.5B-Solar-Mass Early-Universe Quasar</a> <span>Universe Today</span></li>
+<li><a href="https://arxiv.org/abs/2611.37144v1" target="_blank" rel="noopener noreferrer">[N15] Integration by parts and dlog differential equations for strongly mixed cosmological correlators</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2611.36689v1" target="_blank" rel="noopener noreferrer">[N16] hcd_priya: A High-Column-Density Absorber Emulator for Lyman-$α$ Forest Cosmology</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2611.37805v1" target="_blank" rel="noopener noreferrer">[N17] Tidal web stability across smoothing scales</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://phys.org/news/2026-11-dark-puzzle-deepens-nearby-galaxies.html" target="_blank" rel="noopener noreferrer">[N18] The dark matter puzzle deepens: Nearby galaxies challenge cosmic simulations</a> <span>Phys.org Astronomy and Space</span></li>
+<li><a href="https://arxiv.org/abs/2611.37154v1" target="_blank" rel="noopener noreferrer">[N19] GW231123: lensed, or just flexible?</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://www.universetoday.com/articles/exploding-microscopic-black-holes-warmed-young-universe" target="_blank" rel="noopener noreferrer">[N20] Exploding Microscopic Black Holes Warmed Young Universe</a> <span>Universe Today</span></li>
 <li><a href="https://www.prl.res.in/prl-eng/job_vacancies" target="_blank" rel="noopener noreferrer">[J1] PRL Job Vacancies and Fellowships: current cosmology, astrophysics, and physics opportunities page</a> <span>PRL Job Vacancies and Fellowships</span></li>
 <li><a href="https://www.tifr.res.in/daa/career.html" target="_blank" rel="noopener noreferrer">[J2] TIFR Astronomy and Astrophysics Careers: current cosmology, astrophysics, and physics opportunities page</a> <span>TIFR Astronomy and Astrophysics Careers</span></li>
 <li><a href="https://www.iucaa.in/en/opportunities" target="_blank" rel="noopener noreferrer">[J3] IUCAA Opportunities: current cosmology, astrophysics, and physics opportunities page</a> <span>IUCAA Opportunities</span></li>
