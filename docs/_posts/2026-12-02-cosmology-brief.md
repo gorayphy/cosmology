@@ -1,22 +1,22 @@
 ---
 layout: default
 title: "Cosmology Digest"
-date: 2026-12-02T11:28:48.674359+05:30
-summary: "Latest cosmology news, research, and job opportunities for researchers."
-run_time_ist: "11:28AM"
+date: 2026-12-02T18:04:02.123962+05:30
+summary: "Latest cosmology news, research updates, and job opportunities for researchers."
+run_time_ist: "6:04PM"
 ---
 
 <p class="site-link-wrap"><a class="site-link" href="{{ '/' | relative_url }}">Cosmology Brief</a></p>
 
-<h1 class="brief-run">Gemini Summary: 11:28AM</h1>
+<h1 class="brief-run">Gemini Summary: 6:04PM</h1>
 
 <hr class="brief-rule">
 
 <section class="digest-section">
 <h2>Cosmology News</h2>
 <ul class="digest-points">
-<li><p><strong>Topic:</strong> Astronomers have identified a &quot;little red dot&quot; in the early universe with a fast wind, presenting a new puzzle for understanding these unique JWST discoveries.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://phys.org/news/2026-11-astronomers-red-dot-blasting-fast.html" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> The &quot;Mirror Twin Higgs&quot; model offers a potential framework for understanding dark matter by suggesting it may have its own periodic table.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://phys.org/news/2026-11-dark-periodic-table.html" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> Astronomers have identified a small red object in the early universe, exhibiting a fast wind and unique spectral features, posing a challenge to current explanations.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://phys.org/news/2026-11-astronomers-red-dot-blasting-fast.html" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> The &quot;Mirror Twin Higgs&quot; model proposes that dark matter, comprising 85% of the universe&#x27;s matter, might possess its own periodic table, offering a potential explanation for its elusive nature.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://phys.org/news/2026-11-dark-periodic-table.html" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 <li><p><strong>Topic:</strong> New calculations suggest that tiny black holes evaporating in the early universe could have provided heat with a fainter gravitational-wave signature than previously predicted.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://phys.org/news/2026-11-tiny-black-holes-early-universe.html" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
@@ -24,10 +24,10 @@ run_time_ist: "11:28AM"
 <section class="digest-section">
 <h2>Jobs and Fellowships</h2>
 <ul class="digest-points">
-<li><p><strong>Role/program:</strong> Academic Jobs Online Cosmology provides a global platform for cosmology, astrophysics, and physics opportunities, commonly used for international postdoc and faculty applications.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://academicjobsonline.org/ajo/physics/Cosmology" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> INSPIRE HEP Jobs API lists the Elaine P. Snowden Fellowship in Astronomy/Astrophysics, a global opportunity for academic researchers.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3233734" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> The Postdoctoral Research Position in Quantum Information and Dark Matter at the University of Chicago and University of Tokyo is a global opportunity listed on INSPIRE HEP Jobs API.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3235257" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> Shandong University is offering postdoctoral positions in particle physics, a global opportunity listed on INSPIRE HEP Jobs API.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3235224" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> PRL Job Vacancies and Fellowships: current cosmology, astrophysics, and physics opportunities page.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.prl.res.in/prl-eng/job_vacancies" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> TIFR Astronomy and Astrophysics Careers: current cosmology, astrophysics, and physics opportunities page.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.tifr.res.in/daa/career.html" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> IUCAA Opportunities: current cosmology, astrophysics, and physics opportunities page.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.iucaa.in/en/opportunities" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> HRI Physics Postdoctoral Fellowships: current cosmology, astrophysics, and physics opportunities page.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.hri.res.in/academics/physics/pdf-fellowships/" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
@@ -39,21 +39,21 @@ run_time_ist: "11:28AM"
 <li><a href="https://phys.org/news/2026-11-tiny-black-holes-early-universe.html" target="_blank" rel="noopener noreferrer">[N3] Tiny black holes could have heated the early universe more quietly than expected</a> <span>Phys.org Astronomy and Space</span></li>
 <li><a href="https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html" target="_blank" rel="noopener noreferrer">[N4] A distant galaxy may host two supermassive black holes merging into one</a> <span>Phys.org Astronomy and Space</span></li>
 <li><a href="https://www.universetoday.com/articles/telescope-weighs-a-65b-solar-mass-early-universe-quasar" target="_blank" rel="noopener noreferrer">[N5] Telescope Weighs a 6.5B-Solar-Mass Early-Universe Quasar</a> <span>Universe Today</span></li>
-<li><a href="https://www.sciencedaily.com/releases/2026/11/261124055852.htm" target="_blank" rel="noopener noreferrer">[N6] A space telescope hunting for dark matter just discovered something unexpected</a> <span>ScienceDaily Space and Time</span></li>
-<li><a href="https://arxiv.org/list/astro-ph.CO/recent" target="_blank" rel="noopener noreferrer">[N7] arXiv astro-ph.CO: current cosmology news source</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/list/gr-qc/recent" target="_blank" rel="noopener noreferrer">[N8] arXiv gr-qc Cosmology Search: current cosmology news source</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://www.sciencedaily.com/releases/2026/11/261122060346.htm" target="_blank" rel="noopener noreferrer">[N9] Astronomers may have discovered a black hole born before the first stars</a> <span>ScienceDaily Space and Time</span></li>
+<li><a href="https://arxiv.org/list/astro-ph.CO/recent" target="_blank" rel="noopener noreferrer">[N6] arXiv astro-ph.CO: current cosmology news source</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/list/gr-qc/recent" target="_blank" rel="noopener noreferrer">[N7] arXiv gr-qc Cosmology Search: current cosmology news source</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://www.sciencedaily.com/releases/2026/11/261122060346.htm" target="_blank" rel="noopener noreferrer">[N8] Astronomers may have discovered a black hole born before the first stars</a> <span>ScienceDaily Space and Time</span></li>
+<li><a href="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond" target="_blank" rel="noopener noreferrer">[N9] Gaia unveils two-billion-star map of our galaxy and beyond</a> <span>ESA Top News</span></li>
 <li><a href="https://www.universetoday.com/articles/searching-for-trapped-dark-matter-in-the-sun-earth-jupiter-and-white-dwarfs" target="_blank" rel="noopener noreferrer">[N10] Searching for Trapped Dark Matter in the Sun, Earth, Jupiter and White Dwarfs</a> <span>Universe Today</span></li>
 <li><a href="https://www.universetoday.com/articles/exploding-microscopic-black-holes-warmed-young-universe" target="_blank" rel="noopener noreferrer">[N11] Exploding Microscopic Black Holes Warmed Young Universe</a> <span>Universe Today</span></li>
 <li><a href="https://science.nasa.gov/universe/" target="_blank" rel="noopener noreferrer">[N12] NASA Universe: current cosmology news source</a> <span>NASA Universe</span></li>
 <li><a href="https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/" target="_blank" rel="noopener noreferrer">[N13] APOD: 2026 December 2 – The Curious Case of Abell 35</a> <span>NASA News Releases</span></li>
-<li><a href="https://phys.org/news/2026-12-star-cluster-ages-reconstruct-engulfed.html" target="_blank" rel="noopener noreferrer">[N14] Star cluster ages help reconstruct when one star engulfed its companion</a> <span>Phys.org Astronomy and Space</span></li>
-<li><a href="https://phys.org/news/2026-12-sources-degraded-historical-astronomical-plates.html" target="_blank" rel="noopener noreferrer">[N15] New model helps detect sources on degraded historical astronomical plates</a> <span>Phys.org Astronomy and Space</span></li>
-<li><a href="https://phys.org/news/2026-12-video-tracks-tycho-supernova-chandra.html" target="_blank" rel="noopener noreferrer">[N16] Video tracks Tycho&#x27;s supernova shock wave with help from Chandra</a> <span>Phys.org Astronomy and Space</span></li>
-<li><a href="https://www.sciencedaily.com/releases/2026/11/261130004243.htm" target="_blank" rel="noopener noreferrer">[N17] A star exploded nearly 850 years ago but somehow survived</a> <span>ScienceDaily Space and Time</span></li>
-<li><a href="https://www.universetoday.com/articles/a-30-year-movie-of-tychos-supernovas-expanding-blast-wave" target="_blank" rel="noopener noreferrer">[N18] A 30-Year Movie of Tycho&#x27;s Supernova&#x27;s Expanding Blast Wave</a> <span>Universe Today</span></li>
-<li><a href="https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/" target="_blank" rel="noopener noreferrer">[N19] APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact</a> <span>NASA News Releases</span></li>
-<li><a href="https://phys.org/news/2026-11-nearby-black-holes-disrupt-pulsar.html" target="_blank" rel="noopener noreferrer">[N20] Nearby black holes could disrupt a pulsar&#x27;s cosmic clock</a> <span>Phys.org Astronomy and Space</span></li>
+<li><a href="https://phys.org/news/2026-12-billions-stars-revealed-latest-milky.html" target="_blank" rel="noopener noreferrer">[N14] Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope</a> <span>Phys.org Astronomy and Space</span></li>
+<li><a href="https://phys.org/news/2026-12-star-cluster-ages-reconstruct-engulfed.html" target="_blank" rel="noopener noreferrer">[N15] Star cluster ages help reconstruct when one star engulfed its companion</a> <span>Phys.org Astronomy and Space</span></li>
+<li><a href="https://phys.org/news/2026-12-sources-degraded-historical-astronomical-plates.html" target="_blank" rel="noopener noreferrer">[N16] New model helps detect sources on degraded historical astronomical plates</a> <span>Phys.org Astronomy and Space</span></li>
+<li><a href="https://phys.org/news/2026-12-video-tracks-tycho-supernova-chandra.html" target="_blank" rel="noopener noreferrer">[N17] Video tracks Tycho&#x27;s supernova shock wave with help from Chandra</a> <span>Phys.org Astronomy and Space</span></li>
+<li><a href="https://www.sciencedaily.com/releases/2026/11/261130004243.htm" target="_blank" rel="noopener noreferrer">[N18] A star exploded nearly 850 years ago but somehow survived</a> <span>ScienceDaily Space and Time</span></li>
+<li><a href="https://www.universetoday.com/articles/a-30-year-movie-of-tychos-supernovas-expanding-blast-wave" target="_blank" rel="noopener noreferrer">[N19] A 30-Year Movie of Tycho&#x27;s Supernova&#x27;s Expanding Blast Wave</a> <span>Universe Today</span></li>
+<li><a href="https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/" target="_blank" rel="noopener noreferrer">[N20] APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact</a> <span>NASA News Releases</span></li>
 <li><a href="https://www.prl.res.in/prl-eng/job_vacancies" target="_blank" rel="noopener noreferrer">[J1] PRL Job Vacancies and Fellowships: current cosmology, astrophysics, and physics opportunities page</a> <span>PRL Job Vacancies and Fellowships</span></li>
 <li><a href="https://www.tifr.res.in/daa/career.html" target="_blank" rel="noopener noreferrer">[J2] TIFR Astronomy and Astrophysics Careers: current cosmology, astrophysics, and physics opportunities page</a> <span>TIFR Astronomy and Astrophysics Careers</span></li>
 <li><a href="https://www.iucaa.in/en/opportunities" target="_blank" rel="noopener noreferrer">[J3] IUCAA Opportunities: current cosmology, astrophysics, and physics opportunities page</a> <span>IUCAA Opportunities</span></li>
