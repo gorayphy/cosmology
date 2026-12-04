@@ -1,23 +1,23 @@
 ---
 layout: default
 title: "Cosmology Digest"
-date: 2026-12-04T06:52:05.576499+05:30
+date: 2026-12-04T22:42:52.683851+05:30
 summary: "Latest cosmology research and job opportunities for researchers and students."
-run_time_ist: "6:52AM"
+run_time_ist: "10:42PM"
 ---
 
 <p class="site-link-wrap"><a class="site-link" href="{{ '/' | relative_url }}">Cosmology Brief</a></p>
 
-<h1 class="brief-run">Gemini Summary: 6:52AM</h1>
+<h1 class="brief-run">Gemini Summary: 10:42PM</h1>
 
 <hr class="brief-rule">
 
 <section class="digest-section">
 <h2>Cosmology News</h2>
 <ul class="digest-points">
-<li><p><strong>Topic:</strong> An agentic program was used to search for primordial black hole models in single-field inflation consistent with CMB data.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.03968v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> Sterile neutrino dark matter and a gravitational wave background are predicted by a classically conformal $U(1)_\mathrm{B-L}$ extension of the Standard Model.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.02636v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> Type Ia Supernovae nucleosynthesis signatures in the MeV background are presented, offering a complement to standard candle studies.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.04337v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> New analysis of DESI BAO data probes dark energy dynamics and consistency with the standard cosmological model.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.04947v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> The GRAVITAX code is introduced for testing deviations from general relativity on cosmological scales using differentiable Boltzmann methods.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.06208v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> Buchert scaling cosmologies are tested against late-time observations, examining how relativistic averaging might mimic dark energy.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.05125v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
@@ -34,26 +34,26 @@ run_time_ist: "6:52AM"
 <details class="sources-considered">
 <summary>Sources considered</summary>
 <ul>
-<li><a href="https://arxiv.org/abs/2612.03968v1" target="_blank" rel="noopener noreferrer">[N1] Agentic program search for primordial black hole models in single-field inflation</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.02636v1" target="_blank" rel="noopener noreferrer">[N2] Sterile neutrino dark matter and gravitational waves in a supercooled Universe</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.04337v1" target="_blank" rel="noopener noreferrer">[N3] Signatures of Nucleosynthesis from Type Ia Supernovae in the MeV Background</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.02706v1" target="_blank" rel="noopener noreferrer">[N4] Strongly lensed quasar science with the Keck All-sky Precision Adaptive-optics system</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.03097v1" target="_blank" rel="noopener noreferrer">[N5] Phantom dark energy does not necessarily imply a Big Rip</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.02595v1" target="_blank" rel="noopener noreferrer">[N6] Employing realistic baryonic feedback and adding cross-boundary pairs for primordial non-Gaussianity measurements using kinematic Sunyaev-Zel&#x27;dovich tomography with DESI DR2 and ACT DR6</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.03222v1" target="_blank" rel="noopener noreferrer">[N7] Effective-model approach to exotic heating with the 21-cm power spectrum</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.02826v1" target="_blank" rel="noopener noreferrer">[N8] fiberassign: Assigning Fibers to Targets for the Dark Energy Spectroscopic Instrument</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.02780v1" target="_blank" rel="noopener noreferrer">[N9] Cosmological N-Body Simulations of Dissipative Self-Interacting Dark Matter</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.04127v1" target="_blank" rel="noopener noreferrer">[N10] Relativistic Tensor Virial Theorem in FLRW Spacetimes</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.03279v1" target="_blank" rel="noopener noreferrer">[N11] Data-Driven Bayesian Joint Constraints on Fuzzy Dark Matter from Dwarf Galaxies</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://phys.org/news/2026-11-astronomers-red-dot-blasting-fast.html" target="_blank" rel="noopener noreferrer">[N12] Astronomers find a little red dot blasting out a fast wind</a> <span>Phys.org Astronomy and Space</span></li>
-<li><a href="https://phys.org/news/2026-12-multi-tier-newtonian-gravity-universe.html" target="_blank" rel="noopener noreferrer">[N13] Multi-tier Newtonian Gravity models the universe&#x27;s expansion as a network of interacting cosmic-web nodes</a> <span>Phys.org Astronomy and Space</span></li>
-<li><a href="https://arxiv.org/abs/2612.04341v1" target="_blank" rel="noopener noreferrer">[N14] Polarization Lifetime Reversals for Massive Vector Fields near Extremal Kerr Black Holes</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.04246v1" target="_blank" rel="noopener noreferrer">[N15] Cubic Love numbers of Schwarzschild black holes: symmetry and general multipoles</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.04193v1" target="_blank" rel="noopener noreferrer">[N16] Gravitational-wave reconstruction of quark-matter equation of state</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.04160v1" target="_blank" rel="noopener noreferrer">[N17] Horizon geometry from the photon counts of an oriented falling atom</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.04092v1" target="_blank" rel="noopener noreferrer">[N18] R-mode Frequencies and Growth Times of Rapidly Rotating Cold and Hot Newborn Neutron Stars in Full General Relativity</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.04060v1" target="_blank" rel="noopener noreferrer">[N19] First post-Newtonian waveforms and gravitational memory from quasi-circular inspirals of spontaneously scalarized charged black holes</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.04022v1" target="_blank" rel="noopener noreferrer">[N20] From Light-Ray Supersymmetry to $\mathcal{L}_Λw_{1+\infty}$ Algebras</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.04947v1" target="_blank" rel="noopener noreferrer">[N1] Diagnosing dark energy in the post-DESI era: From effective dynamics to multi-probe consistency tests</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.06208v1" target="_blank" rel="noopener noreferrer">[N2] GRAVITAX: testing gravity with a differentiable Boltzmann code</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.05125v1" target="_blank" rel="noopener noreferrer">[N3] Can Relativistic Averaging Mimic Dark Energy? Light Propagation and Late-Time Tests of Buchert Scaling Cosmologies</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.06282v1" target="_blank" rel="noopener noreferrer">[N4] Tracing baryons with kinematic Sunyaev-Zel&#x27;dovich effect and Fast Radio Bursts</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.04753v1" target="_blank" rel="noopener noreferrer">[N5] Forecasting Robust Primordial Non-Gaussianity Constraints from SPHEREx Tomography in the Presence of Angular Systematics</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.05932v1" target="_blank" rel="noopener noreferrer">[N6] How Uncertain is $H_0$?: A blinded estimate from the Type Ia supernova distance ladder and consistency with the standard cosmological model</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.05931v1" target="_blank" rel="noopener noreferrer">[N7] Non-commutative effects in gravitational background induced by the Seiberg-Witten map</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.05537v1" target="_blank" rel="noopener noreferrer">[N8] Inflationary dynamics in constrained Gaussian random potentials</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.04498v1" target="_blank" rel="noopener noreferrer">[N9] Cosmological Implications of the LUX-ZEPLIN Event for Boosted Dark Matter</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.04337v1" target="_blank" rel="noopener noreferrer">[N10] Signatures of Nucleosynthesis from Type Ia Supernovae in the MeV Background</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.05363v1" target="_blank" rel="noopener noreferrer">[N11] The skewness of the weak-lensing convergence: a halo-model comparison with simulations</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.04630v1" target="_blank" rel="noopener noreferrer">[N12] Same energy, different fate: gravitational-wave phase shifts the threshold for inflation</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.04501v1" target="_blank" rel="noopener noreferrer">[N13] Generic Constraints on Post-Inflationary Varying-Mass Solutions to Axion Isocurvature</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.06190v1" target="_blank" rel="noopener noreferrer">[N14] Accelerating Bayesian inference of GWTC-4.0 with GPU-native samplers</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.06116v1" target="_blank" rel="noopener noreferrer">[N15] From Scattering Amplitudes to Geometry: Periods and Feynman Integrals in Classical Gravity</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.06011v1" target="_blank" rel="noopener noreferrer">[N16] Cepheid Metallicity in the Leavitt Law (C--MetaLL) survey - XI. Metallicity dependence of period-Wesenheit relations based on Gaia DR4 parallaxes</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.05646v1" target="_blank" rel="noopener noreferrer">[N17] Time-Domain Strong-field Lensing of Background Sources by an Accreting Black Hole</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.05533v1" target="_blank" rel="noopener noreferrer">[N18] Scalarized black holes with an inverted Higgs potential: the approach to zero-temperature</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.05970v1" target="_blank" rel="noopener noreferrer">[N19] Exact horizon fluxes, NHEK throat and the Meissner effect of genuine Kerr--Bertotti--Robinson black holes</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.05936v1" target="_blank" rel="noopener noreferrer">[N20] Creation of an Expanding Universe from an Oscillating State in Quantum Cosmology</a> <span>arXiv gr-qc Cosmology Search</span></li>
 <li><a href="https://www.prl.res.in/prl-eng/job_vacancies" target="_blank" rel="noopener noreferrer">[J1] PRL Job Vacancies and Fellowships: current cosmology, astrophysics, and physics opportunities page</a> <span>PRL Job Vacancies and Fellowships</span></li>
 <li><a href="https://www.tifr.res.in/daa/career.html" target="_blank" rel="noopener noreferrer">[J2] TIFR Astronomy and Astrophysics Careers: current cosmology, astrophysics, and physics opportunities page</a> <span>TIFR Astronomy and Astrophysics Careers</span></li>
 <li><a href="https://www.iucaa.in/en/opportunities" target="_blank" rel="noopener noreferrer">[J3] IUCAA Opportunities: current cosmology, astrophysics, and physics opportunities page</a> <span>IUCAA Opportunities</span></li>
@@ -90,8 +90,8 @@ run_time_ist: "6:52AM"
 <li><a href="https://inspirehep.net/jobs/3236642" target="_blank" rel="noopener noreferrer">[J34] PhD position in Gravitational Self-Force at Center of Gravity, Copenhagen, Denmark</a> <span>INSPIRE HEP Jobs API</span></li>
 <li><a href="https://www.jsps.go.jp/english/e-fellow/" target="_blank" rel="noopener noreferrer">[J35] JSPS Postdoctoral Fellowship: current cosmology, astrophysics, and physics opportunities page</a> <span>JSPS Postdoctoral Fellowship</span></li>
 <li><a href="https://inspirehep.net/jobs/3234287" target="_blank" rel="noopener noreferrer">[J36] Research Fellow (Particle Physics &amp; Cosmology)</a> <span>INSPIRE HEP Jobs API</span></li>
-<li><a href="https://inspirehep.net/jobs/3235219" target="_blank" rel="noopener noreferrer">[J37] PhD in Devices for Axion Dark Matter Detection</a> <span>INSPIRE HEP Jobs API</span></li>
-<li><a href="https://inspirehep.net/jobs/3235756" target="_blank" rel="noopener noreferrer">[J38] Senior experimental position in Gravitational Waves</a> <span>INSPIRE HEP Jobs API</span></li>
+<li><a href="https://inspirehep.net/jobs/3235756" target="_blank" rel="noopener noreferrer">[J37] Senior experimental position in Gravitational Waves</a> <span>INSPIRE HEP Jobs API</span></li>
+<li><a href="https://inspirehep.net/jobs/3235219" target="_blank" rel="noopener noreferrer">[J38] PhD in Devices for Axion Dark Matter Detection</a> <span>INSPIRE HEP Jobs API</span></li>
 <li><a href="https://inspirehep.net/jobs/3236623" target="_blank" rel="noopener noreferrer">[J39] Head of Technical Infrastructure Laboratory (Technical Coordinator)</a> <span>INSPIRE HEP Jobs API</span></li>
 <li><a href="https://inspirehep.net/jobs/3234297" target="_blank" rel="noopener noreferrer">[J40] PhD positions @Szczecin Cosmology Group</a> <span>INSPIRE HEP Jobs API</span></li>
 <li><a href="https://inspirehep.net/jobs/3237208" target="_blank" rel="noopener noreferrer">[J41] PhD positions in Theoretical Particle Physics</a> <span>INSPIRE HEP Jobs API</span></li>
