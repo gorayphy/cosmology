@@ -1,23 +1,23 @@
 ---
 layout: default
 title: "Cosmology Digest"
-date: 2026-12-05T13:45:19.675995+05:30
-summary: "Latest cosmology research and opportunities for physicists."
-run_time_ist: "1:45PM"
+date: 2026-12-05T22:51:47.562538+05:30
+summary: "Latest research and opportunities in cosmology for researchers and students."
+run_time_ist: "10:51PM"
 ---
 
 <p class="site-link-wrap"><a class="site-link" href="{{ '/' | relative_url }}">Cosmology Brief</a></p>
 
-<h1 class="brief-run">Gemini Summary: 1:45PM</h1>
+<h1 class="brief-run">Gemini Summary: 10:51PM</h1>
 
 <hr class="brief-rule">
 
 <section class="digest-section">
 <h2>Cosmology News</h2>
 <ul class="digest-points">
-<li><p><strong>Topic:</strong> Recent DESI BAO measurements refine our understanding of cosmic acceleration and dark energy dynamics.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.04947v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> Buchert scaling cosmologies are tested against late-time observations to quantify their mimicry of dark energy.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.05125v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> GRAVITAX, a differentiable Boltzmann code, is introduced for testing deviations from general relativity on cosmological scales.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.06208v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> Recent DESI BAO measurements refine dark energy diagnostics and consistency tests for cosmic acceleration.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.04947v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> Buchert scaling cosmologies are tested against late-time observations to quantify how relativistic averaging might mimic dark energy.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.05125v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> GRAVITAX, a differentiable Boltzmann code, is introduced for testing gravity on cosmological scales by parameterizing deviations from general relativity.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.06208v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
