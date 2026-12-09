@@ -1,54 +1,53 @@
 ---
 layout: default
 title: "Cosmology Digest"
-date: 2026-12-09T02:11:09.792360+05:30
-summary: "Latest cosmology research and job opportunities for physicists."
-run_time_ist: "2:11AM"
+date: 2026-12-09T06:22:59.932231+05:30
+summary: "Latest research and opportunities in cosmology for researchers and students."
+run_time_ist: "6:22AM"
 ---
 
 <p class="site-link-wrap"><a class="site-link" href="{{ '/' | relative_url }}">Cosmology Brief</a></p>
 
-<h1 class="brief-run">Gemini Summary: 2:11AM</h1>
+<h1 class="brief-run">Gemini Summary: 6:22AM</h1>
 
 <hr class="brief-rule">
 
 <section class="digest-section">
 <h2>Cosmology News</h2>
 <ul class="digest-points">
-<li><p><strong>Topic:</strong> String-inspired gravity models are observationally compatible with DESI data and offer insights into dark energy predictions.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.09251v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> CMB secondary measurements have ruled out modified cosmology explanations for high-redshift JWST observations, suggesting standard cosmology remains viable.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.11182v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> DESI, CMB, and supernova data suggest dynamical dark energy, but its origin is still uncertain, prompting research into FRBs and galaxy clustering for clarification.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.10665v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> CMB secondary measurements constrain modified cosmology models for high-redshift JWST observations.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.11182v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> Fast Radio Bursts combined with DESI, CMB, and supernova data may break dark energy parameter degeneracies.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.10665v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> Primordial black holes are explored as a potential source for the Universe&#x27;s entropy history.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.10409v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
 <section class="digest-section">
 <h2>Jobs and Fellowships</h2>
 <ul class="digest-points">
-<li><p><strong>Role/program:</strong> PRL Job Vacancies and Fellowships: current cosmology, astrophysics, and physics opportunities page.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.prl.res.in/prl-eng/job_vacancies" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> TIFR Astronomy and Astrophysics Careers: current cosmology, astrophysics, and physics opportunities page.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.tifr.res.in/daa/career.html" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> IUCAA Opportunities: current cosmology, astrophysics, and physics opportunities page.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.iucaa.in/en/opportunities" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> HRI Physics Postdoctoral Fellowships: current cosmology, astrophysics, and physics opportunities page.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.hri.res.in/academics/physics/pdf-fellowships/" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> Academic Jobs Online Cosmology: current cosmology, astrophysics, and physics opportunities page.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://academicjobsonline.org/ajo/physics/Cosmology" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Postdoctoral position in gravitational physics, quantum gravity and foundations of physics at UCM.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3236157" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Postdoctoral position on Collider Physics &amp; Dark Matter at Nanjing Normal University.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3237127" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Research Fellowship in Theoretical Neutrino Astrophysics at GSSI.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3237758" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Postdoctoral position in gravitational-wave searches with pulsar timing and astrometry at Imperial College London.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3238907" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
 <details class="sources-considered">
 <summary>Sources considered</summary>
 <ul>
-<li><a href="https://arxiv.org/abs/2612.09251v1" target="_blank" rel="noopener noreferrer">[N1] DESI Observationally Compatible String-inspired Gravity</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.11182v1" target="_blank" rel="noopener noreferrer">[N2] CMB Secondary Measurements Rule Out Modified Cosmology for High-Redshift JWST Observations</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.10665v1" target="_blank" rel="noopener noreferrer">[N3] Breaking Dark Energy Degeneracies with Fast Radio Bursts and Galaxy Clustering</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.10409v1" target="_blank" rel="noopener noreferrer">[N4] The History of Entropy: Primordial Black Hole Mischief?</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.09538v1" target="_blank" rel="noopener noreferrer">[N5] Cosmological Neutrino-Mass Constraints across Dark-Energy Parameterizations</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.11182v1" target="_blank" rel="noopener noreferrer">[N1] CMB Secondary Measurements Rule Out Modified Cosmology for High-Redshift JWST Observations</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.10665v1" target="_blank" rel="noopener noreferrer">[N2] Breaking Dark Energy Degeneracies with Fast Radio Bursts and Galaxy Clustering</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.10409v1" target="_blank" rel="noopener noreferrer">[N3] The History of Entropy: Primordial Black Hole Mischief?</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.09538v1" target="_blank" rel="noopener noreferrer">[N4] Cosmological Neutrino-Mass Constraints across Dark-Energy Parameterizations</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.09251v1" target="_blank" rel="noopener noreferrer">[N5] DESI Observationally Compatible String-inspired Gravity</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.09140v1" target="_blank" rel="noopener noreferrer">[N6] Constraints on interacting viscous dark matter in $w_0w_a$CDM Universe using DESI DR2, Pantheon+, cosmic chronometer, and CMB measurements</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.10516v1" target="_blank" rel="noopener noreferrer">[N7] Lack of CMB Correlations in a Statistically Isotropic Universe</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.10025v1" target="_blank" rel="noopener noreferrer">[N8] Dark Matter estimation as simple as possible</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.09262v1" target="_blank" rel="noopener noreferrer">[N9] Early Dark Energy Realization from a Kination-modified Axion Model</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.11407v1" target="_blank" rel="noopener noreferrer">[N10] Standard Crosses (+) and tracks (=): using jet-powered radio sources to constrain Cosmic Birefringence</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.09545v1" target="_blank" rel="noopener noreferrer">[N11] Evidence for a relativistic dipole in galaxy clustering on linear scales</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://phys.org/news/2026-12-nasa-unveiling-roman-space-telescope.html" target="_blank" rel="noopener noreferrer">[N12] NASA is unveiling its Roman Space Telescope&#x27;s first images soon—before that, they must be taken, processed and chosen</a> <span>Phys.org Astronomy and Space</span></li>
-<li><a href="https://arxiv.org/abs/2612.10554v1" target="_blank" rel="noopener noreferrer">[N13] The Trispectrum at the Cosmological Collider: Analytic Shapes and Planck Bounds</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.09353v1" target="_blank" rel="noopener noreferrer">[N14] Introducing Diffsky: A Differentiable Model of the Galaxy-Halo Connection</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.11407v1" target="_blank" rel="noopener noreferrer">[N9] Standard Crosses (+) and tracks (=): using jet-powered radio sources to constrain Cosmic Birefringence</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.09545v1" target="_blank" rel="noopener noreferrer">[N10] Evidence for a relativistic dipole in galaxy clustering on linear scales</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://phys.org/news/2026-12-nasa-unveiling-roman-space-telescope.html" target="_blank" rel="noopener noreferrer">[N11] NASA is unveiling its Roman Space Telescope&#x27;s first images soon—before that, they must be taken, processed and chosen</a> <span>Phys.org Astronomy and Space</span></li>
+<li><a href="https://arxiv.org/abs/2612.10554v1" target="_blank" rel="noopener noreferrer">[N12] The Trispectrum at the Cosmological Collider: Analytic Shapes and Planck Bounds</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.09353v1" target="_blank" rel="noopener noreferrer">[N13] Introducing Diffsky: A Differentiable Model of the Galaxy-Halo Connection</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.09262v1" target="_blank" rel="noopener noreferrer">[N14] Early Dark Energy Realization from a Kination-modified Axion Model</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.10002v1" target="_blank" rel="noopener noreferrer">[N15] Probing reheating temperature in non-thermal leptogenesis from inflaton decay</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://phys.org/news/2026-12-astronomers-galaxy-stars-billion-years.html" target="_blank" rel="noopener noreferrer">[N16] Astronomers find a galaxy that stopped making stars at least 12.5 billion years ago</a> <span>Phys.org Astronomy and Space</span></li>
 <li><a href="https://arxiv.org/abs/2612.11659v1" target="_blank" rel="noopener noreferrer">[N17] Rotating conformal boundaries in gravity: locality and vanishing Weyl anomalies</a> <span>arXiv gr-qc Cosmology Search</span></li>
@@ -81,24 +80,24 @@ run_time_ist: "2:11AM"
 <li><a href="https://inspirehep.net/jobs/3237758" target="_blank" rel="noopener noreferrer">[J24] Research Fellowship in Theoretical Neutrino Astrophysics</a> <span>INSPIRE HEP Jobs API</span></li>
 <li><a href="https://inspirehep.net/jobs/3238907" target="_blank" rel="noopener noreferrer">[J25] Postdoctoral position in gravitational-wave searches with pulsar timing and astrometry</a> <span>INSPIRE HEP Jobs API</span></li>
 <li><a href="https://inspirehep.net/jobs/3235815" target="_blank" rel="noopener noreferrer">[J26] Expression of Interest – ET-STAR - Postdoctoral Position in Cosmology, Gravitational Waves and Data Analysis</a> <span>INSPIRE HEP Jobs API</span></li>
-<li><a href="https://inspirehep.net/jobs/3235257" target="_blank" rel="noopener noreferrer">[J27] Postdoctoral Research Position in Quantum Information and Dark Matter — University of Chicago and University of Tokyo</a> <span>INSPIRE HEP Jobs API</span></li>
-<li><a href="https://inspirehep.net/jobs/3235224" target="_blank" rel="noopener noreferrer">[J28] Postdoctoral positions in particle physics</a> <span>INSPIRE HEP Jobs API</span></li>
-<li><a href="https://inspirehep.net/jobs/3238181" target="_blank" rel="noopener noreferrer">[J29] Postdoctoral Position</a> <span>INSPIRE HEP Jobs API</span></li>
-<li><a href="https://inspirehep.net/jobs/3236641" target="_blank" rel="noopener noreferrer">[J30] Postdoctoral Positions in Theoretical Particle Physics and Particle Cosmology</a> <span>INSPIRE HEP Jobs API</span></li>
-<li><a href="https://inspirehep.net/jobs/3235757" target="_blank" rel="noopener noreferrer">[J31] Postdoctoral Position in Theoretical Particle Physics</a> <span>INSPIRE HEP Jobs API</span></li>
-<li><a href="https://inspirehep.net/jobs/3235746" target="_blank" rel="noopener noreferrer">[J32] Research Associate / Fellow (Fixed Term)</a> <span>INSPIRE HEP Jobs API</span></li>
+<li><a href="https://inspirehep.net/jobs/3239389" target="_blank" rel="noopener noreferrer">[J27] Teaching Assistant Professor of Physics</a> <span>INSPIRE HEP Jobs API</span></li>
+<li><a href="https://inspirehep.net/jobs/3239379" target="_blank" rel="noopener noreferrer">[J28] Assistant Professor in Experimental Particle Physics</a> <span>INSPIRE HEP Jobs API</span></li>
+<li><a href="https://inspirehep.net/jobs/3239357" target="_blank" rel="noopener noreferrer">[J29] Postdoctoral position in theoretical particle physics</a> <span>INSPIRE HEP Jobs API</span></li>
+<li><a href="https://inspirehep.net/jobs/3238181" target="_blank" rel="noopener noreferrer">[J30] Postdoctoral Position</a> <span>INSPIRE HEP Jobs API</span></li>
+<li><a href="https://inspirehep.net/jobs/3236641" target="_blank" rel="noopener noreferrer">[J31] Postdoctoral Positions in Theoretical Particle Physics and Particle Cosmology</a> <span>INSPIRE HEP Jobs API</span></li>
+<li><a href="https://inspirehep.net/jobs/3239309" target="_blank" rel="noopener noreferrer">[J32] Postdoctoral Fellow in primordial magnetic field evolution</a> <span>INSPIRE HEP Jobs API</span></li>
 <li><a href="https://inspirehep.net/jobs/3236540" target="_blank" rel="noopener noreferrer">[J33] Postdoctoral researcher for DESIR Multipurpose Decay Station and preparation of first TAGS experiments at DESIR</a> <span>INSPIRE HEP Jobs API</span></li>
 <li><a href="https://inspirehep.net/jobs/3236642" target="_blank" rel="noopener noreferrer">[J34] PhD position in Gravitational Self-Force at Center of Gravity, Copenhagen, Denmark</a> <span>INSPIRE HEP Jobs API</span></li>
 <li><a href="https://www.jsps.go.jp/english/e-fellow/" target="_blank" rel="noopener noreferrer">[J35] JSPS Postdoctoral Fellowship: current cosmology, astrophysics, and physics opportunities page</a> <span>JSPS Postdoctoral Fellowship</span></li>
 <li><a href="https://inspirehep.net/jobs/3235756" target="_blank" rel="noopener noreferrer">[J36] Senior experimental position in Gravitational Waves</a> <span>INSPIRE HEP Jobs API</span></li>
-<li><a href="https://inspirehep.net/jobs/3235219" target="_blank" rel="noopener noreferrer">[J37] PhD in Devices for Axion Dark Matter Detection</a> <span>INSPIRE HEP Jobs API</span></li>
-<li><a href="https://inspirehep.net/jobs/3238182" target="_blank" rel="noopener noreferrer">[J38] PhD Position in Hunting for Dark Matter using Levitated Superconductors</a> <span>INSPIRE HEP Jobs API</span></li>
-<li><a href="https://inspirehep.net/jobs/3236623" target="_blank" rel="noopener noreferrer">[J39] Head of Technical Infrastructure Laboratory (Technical Coordinator)</a> <span>INSPIRE HEP Jobs API</span></li>
-<li><a href="https://inspirehep.net/jobs/3238189" target="_blank" rel="noopener noreferrer">[J40] Post-Doctoral Associate in the Division of Science (Physics)</a> <span>INSPIRE HEP Jobs API</span></li>
-<li><a href="https://inspirehep.net/jobs/3237208" target="_blank" rel="noopener noreferrer">[J41] PhD positions in Theoretical Particle Physics</a> <span>INSPIRE HEP Jobs API</span></li>
-<li><a href="https://inspirehep.net/jobs/3235787" target="_blank" rel="noopener noreferrer">[J42] KSETA Europe: PhD positions in theoretical and experimental (astro-)particle physics and enabling technologies</a> <span>INSPIRE HEP Jobs API</span></li>
-<li><a href="https://inspirehep.net/jobs/3238180" target="_blank" rel="noopener noreferrer">[J43] Postdoc position in Levitated Quantum Sensing</a> <span>INSPIRE HEP Jobs API</span></li>
-<li><a href="https://inspirehep.net/jobs/3237211" target="_blank" rel="noopener noreferrer">[J44] PhD position in Cosmology</a> <span>INSPIRE HEP Jobs API</span></li>
+<li><a href="https://inspirehep.net/jobs/3238182" target="_blank" rel="noopener noreferrer">[J37] PhD Position in Hunting for Dark Matter using Levitated Superconductors</a> <span>INSPIRE HEP Jobs API</span></li>
+<li><a href="https://inspirehep.net/jobs/3236623" target="_blank" rel="noopener noreferrer">[J38] Head of Technical Infrastructure Laboratory (Technical Coordinator)</a> <span>INSPIRE HEP Jobs API</span></li>
+<li><a href="https://inspirehep.net/jobs/3238189" target="_blank" rel="noopener noreferrer">[J39] Post-Doctoral Associate in the Division of Science (Physics)</a> <span>INSPIRE HEP Jobs API</span></li>
+<li><a href="https://inspirehep.net/jobs/3237208" target="_blank" rel="noopener noreferrer">[J40] PhD positions in Theoretical Particle Physics</a> <span>INSPIRE HEP Jobs API</span></li>
+<li><a href="https://inspirehep.net/jobs/3235787" target="_blank" rel="noopener noreferrer">[J41] KSETA Europe: PhD positions in theoretical and experimental (astro-)particle physics and enabling technologies</a> <span>INSPIRE HEP Jobs API</span></li>
+<li><a href="https://inspirehep.net/jobs/3238180" target="_blank" rel="noopener noreferrer">[J42] Postdoc position in Levitated Quantum Sensing</a> <span>INSPIRE HEP Jobs API</span></li>
+<li><a href="https://inspirehep.net/jobs/3237211" target="_blank" rel="noopener noreferrer">[J43] PhD position in Cosmology</a> <span>INSPIRE HEP Jobs API</span></li>
+<li><a href="https://inspirehep.net/jobs/3239307" target="_blank" rel="noopener noreferrer">[J44] PhD Positions at Nanjing University</a> <span>INSPIRE HEP Jobs API</span></li>
 <li><a href="https://www.ictp.it/opportunities" target="_blank" rel="noopener noreferrer">[J45] ICTP Opportunities: current cosmology, astrophysics, and physics opportunities page</a> <span>ICTP Opportunities</span></li>
 <li><a href="https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship" target="_blank" rel="noopener noreferrer">[J46] Humboldt Research Fellowship: current cosmology, astrophysics, and physics opportunities page</a> <span>Humboldt Research Fellowship</span></li>
 <li><a href="https://royalsociety.org/grants/newton-international-fellowships/" target="_blank" rel="noopener noreferrer">[J47] Newton International Fellowship: current cosmology, astrophysics, and physics opportunities page</a> <span>Newton International Fellowship</span></li>
