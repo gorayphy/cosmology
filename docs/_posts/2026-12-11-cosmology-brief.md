@@ -1,23 +1,23 @@
 ---
 layout: default
 title: "Cosmology Digest"
-date: 2026-12-11T12:43:01.048684+05:30
+date: 2026-12-11T21:06:13.695725+05:30
 summary: "Latest research and opportunities in cosmology for researchers and students."
-run_time_ist: "12:43PM"
+run_time_ist: "9:06PM"
 ---
 
 <p class="site-link-wrap"><a class="site-link" href="{{ '/' | relative_url }}">Cosmology Brief</a></p>
 
-<h1 class="brief-run">Gemini Summary: 12:43PM</h1>
+<h1 class="brief-run">Gemini Summary: 9:06PM</h1>
 
 <hr class="brief-rule">
 
 <section class="digest-section">
 <h2>Cosmology News</h2>
 <ul class="digest-points">
-<li><p><strong>Topic:</strong> New constraints on dark matter decays are derived using COMAP line intensity mapping, potentially shedding light on axion properties.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.17302v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> The assumption that galaxy content depends solely on halo mass is tested using DESI galaxies, ACT CMB lensing, and the cosmic web.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.16156v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> Dynamical dark energy models are tested using the PRIYA-eBOSS Lyman-$α$ Forest likelihood, investigating the time-evolving dark-energy equation of state.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.15935v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> New constraints on inflationary gravitational waves are presented using Planck and ACT CMB data, impacting models of the early universe.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.16093v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> Testing dynamical dark energy with the PRIYA-eBOSS Lyman-$α$ Forest Likelihood provides evidence for a time-evolving dark-energy equation of state.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.15935v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> Novel constraints on dark-matter decays are derived using COMAP line intensity mapping, probing axion dark matter candidates.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.17302v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
@@ -25,12 +25,12 @@ run_time_ist: "12:43PM"
 <h2>Jobs and Fellowships</h2>
 <ul class="digest-points">
 <li><p><strong>Role/program:</strong> Junior Faculty Position in Observational Astrophysics/Astronomy at Cyprus U. is a global opportunity for academic researchers.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3240063" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> Postdoctoral position on Collider Physics &amp; Dark Matter at Nanjing Normal University is a global opportunity for academic researchers.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3237127" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> Research Fellowship in Theoretical Neutrino Astrophysics at GSSI, Aquila is a global opportunity for academic researchers.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3237758" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> Postdoctoral position in gravitational-wave searches with pulsar timing and astrometry at Imperial College London is a global opportunity for academic researchers.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3238907" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> Marie Curie Postdoctoral Fellowships offer European-based opportunities open to international researchers.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> Academic Jobs Online Cosmology provides a portal for global cosmology, astrophysics, and physics opportunities.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://academicjobsonline.org/ajo/physics/Cosmology" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> Physics World Astronomy Cosmology Postdocs lists global opportunities for cosmology and astrophysics postdoctoral positions.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.physicsworldjobs.com/jobs/astronomy-cosmology-and-space-science/academic-postdoc/" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Postdoctoral position on Collider Physics &amp; Dark Matter at Nanjing Normal University is a global opportunity for researchers.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3237127" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Research Fellowship in Theoretical Neutrino Astrophysics at GSSI, Aquila is a global opportunity for researchers.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3237758" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Postdoctoral position in gravitational-wave searches with pulsar timing and astrometry at Imperial College London is a global opportunity.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3238907" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> PRL Job Vacancies and Fellowships is a portal for current cosmology, astrophysics, and physics opportunities in India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.prl.res.in/prl-eng/job_vacancies" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> TIFR Astronomy and Astrophysics Careers is a portal for current cosmology, astrophysics, and physics opportunities in India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.tifr.res.in/daa/career.html" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> IUCAA Opportunities is a portal for current cosmology, astrophysics, and physics opportunities in India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.iucaa.in/en/opportunities" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
@@ -38,9 +38,9 @@ run_time_ist: "12:43PM"
 <summary>Sources considered</summary>
 <ul>
 <li><a href="https://arxiv.org/abs/2612.17194v1" target="_blank" rel="noopener noreferrer">[N1] Phantom Dark Energy from Evolving Dark Matter Mass in light of Cosmological Data</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.16569v1" target="_blank" rel="noopener noreferrer">[N2] Total neutrino mass bounds and evidence for dynamical dark energy: dependence on parametrization and supernova sample</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.16156v1" target="_blank" rel="noopener noreferrer">[N3] Beyond halo mass: an oriented CMB lensing test of how DESI galaxies trace the cosmic web with ACT and DESI</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.16093v1" target="_blank" rel="noopener noreferrer">[N4] Constraints on inflationary gravitational waves and their contribution to the NANOGrav signal</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.16156v1" target="_blank" rel="noopener noreferrer">[N2] Beyond halo mass: an oriented CMB lensing test of how DESI galaxies trace the cosmic web with ACT and DESI</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.16093v1" target="_blank" rel="noopener noreferrer">[N3] Constraints on inflationary gravitational waves and their contribution to the NANOGrav signal</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.16569v1" target="_blank" rel="noopener noreferrer">[N4] Total neutrino mass bounds and evidence for dynamical dark energy: dependence on parametrization and supernova sample</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.15935v1" target="_blank" rel="noopener noreferrer">[N5] Testing Dynamical Dark Energy with the PRIYA-eBOSS Lyman-$α$ Forest Likelihood</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.17302v1" target="_blank" rel="noopener noreferrer">[N6] Novel constraints on dark-matter decays using COMAP line intensity mapping</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.17108v1" target="_blank" rel="noopener noreferrer">[N7] Testing Statistical Isotropy in the Cosmic Microwave Background with aGNNostic</a> <span>arXiv astro-ph.CO</span></li>
@@ -55,8 +55,8 @@ run_time_ist: "12:43PM"
 <li><a href="https://arxiv.org/abs/2612.17269v1" target="_blank" rel="noopener noreferrer">[N16] Three tests for physically admissible nonlinear electromagnetic sources to the Einstein equations</a> <span>arXiv gr-qc Cosmology Search</span></li>
 <li><a href="https://arxiv.org/abs/2612.17204v1" target="_blank" rel="noopener noreferrer">[N17] Resummed Gravitational Compton Scattering off Schwarzschild Black Holes</a> <span>arXiv gr-qc Cosmology Search</span></li>
 <li><a href="https://arxiv.org/abs/2612.17015v1" target="_blank" rel="noopener noreferrer">[N18] A Spherical Mössbauer Scheme for Proper Acceleration and Gravitational Wave</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.16935v1" target="_blank" rel="noopener noreferrer">[N19] Causal structure rigidity of conformally stationary spacetimes with spacelike conformal boundary</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.16882v1" target="_blank" rel="noopener noreferrer">[N20] Inflation in inverse $f(Q)$ gravity</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.15833v1" target="_blank" rel="noopener noreferrer">[N19] Inflation and the Scalar Amplitude in Asymptotically Safe Gravity</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://phys.org/news/2026-12-galaxies-spiderweb-protocluster-stars-early.html" target="_blank" rel="noopener noreferrer">[N20] Why some galaxies in the Spiderweb protocluster may have stopped forming stars in the early universe</a> <span>Phys.org Astronomy and Space</span></li>
 <li><a href="https://www.prl.res.in/prl-eng/job_vacancies" target="_blank" rel="noopener noreferrer">[J1] PRL Job Vacancies and Fellowships: current cosmology, astrophysics, and physics opportunities page</a> <span>PRL Job Vacancies and Fellowships</span></li>
 <li><a href="https://www.tifr.res.in/daa/career.html" target="_blank" rel="noopener noreferrer">[J2] TIFR Astronomy and Astrophysics Careers: current cosmology, astrophysics, and physics opportunities page</a> <span>TIFR Astronomy and Astrophysics Careers</span></li>
 <li><a href="https://www.iucaa.in/en/opportunities" target="_blank" rel="noopener noreferrer">[J3] IUCAA Opportunities: current cosmology, astrophysics, and physics opportunities page</a> <span>IUCAA Opportunities</span></li>
