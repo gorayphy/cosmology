@@ -1,33 +1,33 @@
 ---
 layout: default
 title: "Cosmology Digest"
-date: 2026-12-13T05:51:51.240204+05:30
+date: 2026-12-13T11:10:31.075122+05:30
 summary: "Latest research and opportunities in cosmology for researchers and students."
-run_time_ist: "5:51AM"
+run_time_ist: "11:10AM"
 ---
 
 <p class="site-link-wrap"><a class="site-link" href="{{ '/' | relative_url }}">Cosmology Brief</a></p>
 
-<h1 class="brief-run">Gemini Summary: 5:51AM</h1>
+<h1 class="brief-run">Gemini Summary: 11:10AM</h1>
 
 <hr class="brief-rule">
 
 <section class="digest-section">
 <h2>Cosmology News</h2>
 <ul class="digest-points">
-<li><p><strong>Topic:</strong> Interacting dark-sector models with evolving dark matter mass are constrained, reconstructing models that match the CPL parametrization.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.17194v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> A test of the galaxy-halo connection assumption using CMB lensing and DESI galaxy data explores dependence beyond halo mass.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.16156v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> Updated constraints on inflationary gravitational waves are presented using Planck and ACT CMB data, considering their contribution to the NANOGrav signal.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.16093v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> Interacting dark-sector models with evolving dark matter mass are constrained, reconstructing models that match the Chevallier-Polarski-Linder parametrization.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.17194v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> Dynamical dark energy constraints on total neutrino mass depend on parametrization and supernova sample, with evidence for dynamical dark energy alongside $\Lambda$CDM.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.16569v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> DESI galaxies&#x27; trace of the cosmic web is tested beyond halo mass using ACT CMB lensing, challenging the assumption that galaxy content depends solely on halo mass.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.16156v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
 <section class="digest-section">
 <h2>Jobs and Fellowships</h2>
 <ul class="digest-points">
-<li><p><strong>Role/program:</strong> Junior Faculty Position in Observational Astrophysics/Astronomy at Cyprus U. is a global opportunity.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3240063" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> Postdoctoral position on Collider Physics &amp; Dark Matter at Nanjing Normal U. is a global opportunity.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3237127" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> Postdoctoral positions in gravitational waves and wave-optics lensing (ERC GLOW) at IFT, Madrid is a global opportunity.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3241202" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> Research Fellowship in Theoretical Neutrino Astrophysics at GSSI, Aquila is a global opportunity.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3237758" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> PRL Job Vacancies and Fellowships: current cosmology, astrophysics, and physics opportunities page. This is a portal for current opportunities in India and globally.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.prl.res.in/prl-eng/job_vacancies" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> TIFR Astronomy and Astrophysics Careers: current cosmology, astrophysics, and physics opportunities page. This is a portal for current opportunities in India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.tifr.res.in/daa/career.html" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> IUCAA Opportunities: current cosmology, astrophysics, and physics opportunities page. This is a portal for current opportunities in India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.iucaa.in/en/opportunities" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> HRI Physics Postdoctoral Fellowships: current cosmology, astrophysics, and physics opportunities page. This is a portal for current opportunities in India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.hri.res.in/academics/physics/pdf-fellowships/" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
@@ -35,16 +35,16 @@ run_time_ist: "5:51AM"
 <summary>Sources considered</summary>
 <ul>
 <li><a href="https://arxiv.org/abs/2612.17194v1" target="_blank" rel="noopener noreferrer">[N1] Phantom Dark Energy from Evolving Dark Matter Mass in light of Cosmological Data</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.16156v1" target="_blank" rel="noopener noreferrer">[N2] Beyond halo mass: an oriented CMB lensing test of how DESI galaxies trace the cosmic web with ACT and DESI</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.16093v1" target="_blank" rel="noopener noreferrer">[N3] Constraints on inflationary gravitational waves and their contribution to the NANOGrav signal</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.16569v1" target="_blank" rel="noopener noreferrer">[N4] Total neutrino mass bounds and evidence for dynamical dark energy: dependence on parametrization and supernova sample</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.16569v1" target="_blank" rel="noopener noreferrer">[N2] Total neutrino mass bounds and evidence for dynamical dark energy: dependence on parametrization and supernova sample</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.16156v1" target="_blank" rel="noopener noreferrer">[N3] Beyond halo mass: an oriented CMB lensing test of how DESI galaxies trace the cosmic web with ACT and DESI</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.16093v1" target="_blank" rel="noopener noreferrer">[N4] Constraints on inflationary gravitational waves and their contribution to the NANOGrav signal</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.15935v1" target="_blank" rel="noopener noreferrer">[N5] Testing Dynamical Dark Energy with the PRIYA-eBOSS Lyman-$α$ Forest Likelihood</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.17302v1" target="_blank" rel="noopener noreferrer">[N6] Novel constraints on dark-matter decays using COMAP line intensity mapping</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.17108v1" target="_blank" rel="noopener noreferrer">[N7] Testing Statistical Isotropy in the Cosmic Microwave Background with aGNNostic</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.16062v1" target="_blank" rel="noopener noreferrer">[N8] PhD Thesis: Primordial black holes and stars in ultra-faint dwarf galaxies</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.16183v1" target="_blank" rel="noopener noreferrer">[N9] Explaining dense perturbers in strong lensing with a small-scale-enhanced primordial power spectrum</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.15859v1" target="_blank" rel="noopener noreferrer">[N10] Can peculiar flows drive apparent phantom dark energy?</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.17097v1" target="_blank" rel="noopener noreferrer">[N11] Dark Matter Relic Abundance from a Late First-Order Phase Transition</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.16183v1" target="_blank" rel="noopener noreferrer">[N8] Explaining dense perturbers in strong lensing with a small-scale-enhanced primordial power spectrum</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.15859v1" target="_blank" rel="noopener noreferrer">[N9] Can peculiar flows drive apparent phantom dark energy?</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.17097v1" target="_blank" rel="noopener noreferrer">[N10] Dark Matter Relic Abundance from a Late First-Order Phase Transition</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.16062v1" target="_blank" rel="noopener noreferrer">[N11] PhD Thesis: Primordial black holes and stars in ultra-faint dwarf galaxies</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.15665v1" target="_blank" rel="noopener noreferrer">[N12] Lensing Anomalies from Wave Dark Matter in Galaxy Clusters</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.17308v1" target="_blank" rel="noopener noreferrer">[N13] Tachyonic Criticality and Exact Stability Thresholds of Einasto Dark Matter Black Holes</a> <span>arXiv gr-qc Cosmology Search</span></li>
 <li><a href="https://arxiv.org/abs/2612.17281v1" target="_blank" rel="noopener noreferrer">[N14] Delayed soliton formation in fuzzy dark matter</a> <span>arXiv astro-ph.CO</span></li>
