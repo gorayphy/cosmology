@@ -1,14 +1,14 @@
 ---
 layout: default
 title: "Cosmology Digest"
-date: 2026-12-17T00:32:39.268865+05:30
-summary: "Latest cosmology research and job opportunities for researchers and students."
-run_time_ist: "12:32AM"
+date: 2026-12-17T03:45:53.236632+05:30
+summary: "Latest cosmology research, news, and job opportunities for researchers."
+run_time_ist: "3:45AM"
 ---
 
 <p class="site-link-wrap"><a class="site-link" href="{{ '/' | relative_url }}">Cosmology Brief</a></p>
 
-<h1 class="brief-run">Gemini Summary: 12:32AM</h1>
+<h1 class="brief-run">Gemini Summary: 3:45AM</h1>
 
 <hr class="brief-rule">
 
@@ -16,18 +16,18 @@ run_time_ist: "12:32AM"
 <h2>Cosmology News</h2>
 <ul class="digest-points">
 <li><p><strong>Topic:</strong> A varying electron mass at recombination is proposed as a solution to both the $H_0$ and negative neutrino mass tensions.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.25042v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> Quintom dark energy models are investigated for their implications on the future fate of the Universe, with results informed by DESI DR2 data.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.24699v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> Induced cold anisotropies on the CMB temperature by cosmic-web optical depth are proposed as a new probe for the missing baryon problem.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.24466v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> Quintom dark energy scenarios are investigated for their implications on the future fate of the Universe, with results informed by DESI DR2 data.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.24699v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> NASA&#x27;s Roman Space Telescope will release its first images next week, showcasing the cosmos with its expansive field of view.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
 <section class="digest-section">
 <h2>Jobs and Fellowships</h2>
 <ul class="digest-points">
-<li><p><strong>Role/program:</strong> PRL Job Vacancies and Fellowships: current cosmology, astrophysics, and physics opportunities page. This portal lists opportunities relevant to cosmology researchers in India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.prl.res.in/prl-eng/job_vacancies" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> TIFR Astronomy and Astrophysics Careers: current cosmology, astrophysics, and physics opportunities page. This portal lists opportunities relevant to cosmology researchers in India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.tifr.res.in/daa/career.html" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> IUCAA Opportunities: current cosmology, astrophysics, and physics opportunities page. This portal lists opportunities relevant to cosmology researchers in India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.iucaa.in/en/opportunities" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> Academic Jobs Online Cosmology: current cosmology, astrophysics, and physics opportunities page. This portal lists global opportunities relevant to cosmology researchers.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://academicjobsonline.org/ajo/physics/Cosmology" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Junior Faculty Position in Observational Astrophysics/Astronomy at Cyprus U.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3240063" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Research Associate in Experimental Particle and Astroparticle Physics at King&#x27;s College London.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3243377" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Postdoctoral positions in gravitational waves and wave-optics lensing (ERC GLOW) at IFT, Madrid.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3241202" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Postdoctoral Scholar - Particle Astrophysics - Wissel Lab at Penn State University.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3242664" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
@@ -44,16 +44,16 @@ run_time_ist: "12:32AM"
 <li><a href="https://arxiv.org/abs/2612.24479v1" target="_blank" rel="noopener noreferrer">[N8] Cosmological perturbations in TDiff gravity</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.24112v1" target="_blank" rel="noopener noreferrer">[N9] The Warm Cosmological Collider: An Open Effective Field Theory Approach</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.24086v1" target="_blank" rel="noopener noreferrer">[N10] Prospects for Probing Primordial Black Holes with Extended Mass Functions Using the 21-cm Forest One-Dimensional Power Spectrum</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.25086v1" target="_blank" rel="noopener noreferrer">[N11] CMB cosmology with simulation-based inference</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.25044v1" target="_blank" rel="noopener noreferrer">[N12] A Handful of Supernovae Cannot Close the Hubble Tension</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.24494v1" target="_blank" rel="noopener noreferrer">[N13] Dish Metrology for the HIRAX Radio Interferometer</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.23571v1" target="_blank" rel="noopener noreferrer">[N14] Measuring the Hubble Constant with FRB--Galaxy Angular Cross-Correlations and Application to the Second CHIME/FRB Catalog</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://phys.org/news/2026-12-pristine-galaxy-insights-star-formation.html" target="_blank" rel="noopener noreferrer">[N15] Surprise find of pristine galaxy promises insights into first star formation</a> <span>Phys.org Astronomy and Space</span></li>
-<li><a href="https://arxiv.org/abs/2612.25101v1" target="_blank" rel="noopener noreferrer">[N16] Direct detection of ultraheavy dark matter through strong gravitational scattering in large extra dimensions</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.24423v1" target="_blank" rel="noopener noreferrer">[N17] Axion strings and domain walls with global and local symmetries</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.24092v1" target="_blank" rel="noopener noreferrer">[N18] The future of the Local Group in a cosmological context</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.23823v1" target="_blank" rel="noopener noreferrer">[N19] Constraint on primordial non-Gaussianity from the galaxy density--kSZ cross-power spectrum</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.23544v1" target="_blank" rel="noopener noreferrer">[N20] Cosmological Collider Search for Heavy Fermions with Chemical Potential</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/" target="_blank" rel="noopener noreferrer">[N11] NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!</a> <span>NASA News Releases</span></li>
+<li><a href="https://arxiv.org/abs/2612.25086v1" target="_blank" rel="noopener noreferrer">[N12] CMB cosmology with simulation-based inference</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.25044v1" target="_blank" rel="noopener noreferrer">[N13] A Handful of Supernovae Cannot Close the Hubble Tension</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.24494v1" target="_blank" rel="noopener noreferrer">[N14] Dish Metrology for the HIRAX Radio Interferometer</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.23571v1" target="_blank" rel="noopener noreferrer">[N15] Measuring the Hubble Constant with FRB--Galaxy Angular Cross-Correlations and Application to the Second CHIME/FRB Catalog</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://phys.org/news/2026-12-pristine-galaxy-insights-star-formation.html" target="_blank" rel="noopener noreferrer">[N16] Surprise find of pristine galaxy promises insights into first star formation</a> <span>Phys.org Astronomy and Space</span></li>
+<li><a href="https://arxiv.org/abs/2612.25101v1" target="_blank" rel="noopener noreferrer">[N17] Direct detection of ultraheavy dark matter through strong gravitational scattering in large extra dimensions</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.24423v1" target="_blank" rel="noopener noreferrer">[N18] Axion strings and domain walls with global and local symmetries</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.24092v1" target="_blank" rel="noopener noreferrer">[N19] The future of the Local Group in a cosmological context</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.23823v1" target="_blank" rel="noopener noreferrer">[N20] Constraint on primordial non-Gaussianity from the galaxy density--kSZ cross-power spectrum</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://www.prl.res.in/prl-eng/job_vacancies" target="_blank" rel="noopener noreferrer">[J1] PRL Job Vacancies and Fellowships: current cosmology, astrophysics, and physics opportunities page</a> <span>PRL Job Vacancies and Fellowships</span></li>
 <li><a href="https://www.tifr.res.in/daa/career.html" target="_blank" rel="noopener noreferrer">[J2] TIFR Astronomy and Astrophysics Careers: current cosmology, astrophysics, and physics opportunities page</a> <span>TIFR Astronomy and Astrophysics Careers</span></li>
 <li><a href="https://www.iucaa.in/en/opportunities" target="_blank" rel="noopener noreferrer">[J3] IUCAA Opportunities: current cosmology, astrophysics, and physics opportunities page</a> <span>IUCAA Opportunities</span></li>
