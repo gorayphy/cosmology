@@ -1,23 +1,23 @@
 ---
 layout: default
 title: "Cosmology Digest"
-date: 2026-12-20T11:00:28.917142+05:30
+date: 2026-12-20T20:12:34.915219+05:30
 summary: "Latest cosmology research and job opportunities for researchers and students."
-run_time_ist: "11:00AM"
+run_time_ist: "8:12PM"
 ---
 
 <p class="site-link-wrap"><a class="site-link" href="{{ '/' | relative_url }}">Cosmology Brief</a></p>
 
-<h1 class="brief-run">Gemini Summary: 11:00AM</h1>
+<h1 class="brief-run">Gemini Summary: 8:12PM</h1>
 
 <hr class="brief-rule">
 
 <section class="digest-section">
 <h2>Cosmology News</h2>
 <ul class="digest-points">
-<li><p><strong>Topic:</strong> DESI DR2 BAO tracers are analyzed for their impact on the equation-of-state of dark energy, combining various configurations.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.28183v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> A higher precision distance to a z&gt;2 Type Ia supernova is achieved using spectrophotometric standardization, addressing redshift evolution concerns.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.29326v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> Primordial black hole clustering is investigated as a mechanism to seed the first galaxies, potentially avoiding CMB distortion constraints.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.29289v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> A higher precision distance to a z&gt;2 Type Ia supernova was determined, crucial for testing the assumption of luminosity evolution with redshift in cosmological models.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.29326v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> Primordial black holes are studied as a mechanism to seed the first galaxies, potentially avoiding CMB $\mu$-distortion constraints.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.29289v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> The impact of different DESI DR2 BAO tracers on dark energy&#x27;s equation-of-state is investigated, combining BAO configurations with Type Ia supernovae data.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.28183v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
@@ -25,38 +25,35 @@ run_time_ist: "11:00AM"
 <h2>Jobs and Fellowships</h2>
 <ul class="digest-points">
 <li><p><strong>Role/program:</strong> DIAS Research Fellowship in Theoretical Physics 2027 at Dublin Institute for Advanced Studies, offering global opportunities for cosmology researchers.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3243887" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> Postdoctoral Scholar - Particle Astrophysics - Wissel Lab at Penn State University, a global opportunity for cosmology researchers.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3242664" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> Research Associate in Experimental Particle and Astroparticle Physics at King&#x27;s College London, a global opportunity for cosmology researchers.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3243377" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> Expression of Interest – ET-STAR - Postdoctoral Position in Gravitational Wave Theory and Phenomenology at University of Pisa, a global opportunity for cosmology researchers.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3242720" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> Academic Jobs Online Cosmology, a global portal for current cosmology, astrophysics, and physics opportunities.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://academicjobsonline.org/ajo/physics/Cosmology" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> Physics World Astronomy Cosmology Postdocs, a global portal for current cosmology, astrophysics, and physics opportunities.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.physicsworldjobs.com/jobs/astronomy-cosmology-and-space-science/academic-postdoc/" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> EURAXESS Research Jobs, a European portal for current cosmology, astrophysics, and physics opportunities.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://euraxess.ec.europa.eu/jobs" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Postdoctoral Scholar - Particle Astrophysics - Wissel Lab at Penn State University, a global opportunity for astrophysics and cosmology researchers.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3242664" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Research Associate in Experimental Particle and Astroparticle Physics at King&#x27;s College London, a global opportunity for particle and astroparticle physics researchers.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3243377" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Expression of Interest – ET-STAR - Postdoctoral Position in Gravitational Wave Theory and Phenomenology at the University of Pisa, a global opportunity for gravitational wave researchers.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3242720" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
 <details class="sources-considered">
 <summary>Sources considered</summary>
 <ul>
-<li><a href="https://arxiv.org/abs/2612.28183v1" target="_blank" rel="noopener noreferrer">[N1] Effects of Different DESI DR2 BAO Tracers on the Equation-of-State of Dark Energy</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.29326v1" target="_blank" rel="noopener noreferrer">[N2] A Higher Precision Distance to a z&gt;2 Type Ia Supernova via Twins Embedding Spectrophotometric Standardization</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.29289v1" target="_blank" rel="noopener noreferrer">[N3] Seeding the First Galaxies through Primordial Black Hole Clustering</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.29326v1" target="_blank" rel="noopener noreferrer">[N1] A Higher Precision Distance to a z&gt;2 Type Ia Supernova via Twins Embedding Spectrophotometric Standardization</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.29289v1" target="_blank" rel="noopener noreferrer">[N2] Seeding the First Galaxies through Primordial Black Hole Clustering</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.28183v1" target="_blank" rel="noopener noreferrer">[N3] Effects of Different DESI DR2 BAO Tracers on the Equation-of-State of Dark Energy</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.29401v1" target="_blank" rel="noopener noreferrer">[N4] Simulation-based inference of the galaxy-halo connection with kNN statistics in deep photometric surveys</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.27368v1" target="_blank" rel="noopener noreferrer">[N5] Just a Phase? Dark Energy Transitions in Light of DESI</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.29400v1" target="_blank" rel="noopener noreferrer">[N6] Normalizing Flow Reionization Likelihood for Cosmological and Astrophysical Constraints</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.29383v1" target="_blank" rel="noopener noreferrer">[N7] From renormalization group flows to inflation in quadratic gravity</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.29258v1" target="_blank" rel="noopener noreferrer">[N8] Augmenting CosmoGridV1 N-Body Simulations with Low-Mass Halos for 21 cm Intensity Mapping</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.29185v1" target="_blank" rel="noopener noreferrer">[N9] Alignments in the emptiest regions of the universe: intrinsic alignments of galaxies around voids in the $\texttt{FLAMINGO}$ simulations</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.28539v1" target="_blank" rel="noopener noreferrer">[N10] CosmoTherm: a numerical framework for cosmological thermalization and CMB spectral distortions</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.29224v1" target="_blank" rel="noopener noreferrer">[N11] Exact Multifield Perturbations Beyond de Sitter</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.28462v1" target="_blank" rel="noopener noreferrer">[N12] Supercooled tachyonic phase transition on the lattice</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.28281v1" target="_blank" rel="noopener noreferrer">[N13] Enhanced chiral gravitational waves from non-canonical axion inflation with homogeneous backreaction</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.29247v1" target="_blank" rel="noopener noreferrer">[N14] Polarized indirect images of equatorial emission around regular compact objects</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.29221v1" target="_blank" rel="noopener noreferrer">[N15] Lorentzian-Euclidean Black Holes: Regularity, Hawking Radiation and Imaging</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.28119v1" target="_blank" rel="noopener noreferrer">[N16] The Neutrino Mass Hierarchy Determined by Cosmological data in $Λ$CDM model in Tension with Neutrino Oscillation Experiments</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.27905v1" target="_blank" rel="noopener noreferrer">[N17] Towards Optimal Source Selection for Shear Measurements</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.29428v1" target="_blank" rel="noopener noreferrer">[N18] Static solutions to the Einstein-Vlasov system as minimisers to the particle number-Casimir functional</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.29374v1" target="_blank" rel="noopener noreferrer">[N19] Self-Dual Higher-Spin Holography on Squashed Spheres</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.29344v1" target="_blank" rel="noopener noreferrer">[N20] Separability of the Motion of Spinning Compact Binaries to 2.5 Post-Newtonian Order</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.29224v1" target="_blank" rel="noopener noreferrer">[N10] Exact Multifield Perturbations Beyond de Sitter</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.29247v1" target="_blank" rel="noopener noreferrer">[N11] Polarized indirect images of equatorial emission around regular compact objects</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.29221v1" target="_blank" rel="noopener noreferrer">[N12] Lorentzian-Euclidean Black Holes: Regularity, Hawking Radiation and Imaging</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.28539v1" target="_blank" rel="noopener noreferrer">[N13] CosmoTherm: a numerical framework for cosmological thermalization and CMB spectral distortions</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.27905v1" target="_blank" rel="noopener noreferrer">[N14] Towards Optimal Source Selection for Shear Measurements</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.29428v1" target="_blank" rel="noopener noreferrer">[N15] Static solutions to the Einstein-Vlasov system as minimisers to the particle number-Casimir functional</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.29374v1" target="_blank" rel="noopener noreferrer">[N16] Self-Dual Higher-Spin Holography on Squashed Spheres</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.29344v1" target="_blank" rel="noopener noreferrer">[N17] Separability of the Motion of Spinning Compact Binaries to 2.5 Post-Newtonian Order</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.29257v1" target="_blank" rel="noopener noreferrer">[N18] Superradiance from Scattering Amplitudes</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.28462v1" target="_blank" rel="noopener noreferrer">[N19] Supercooled tachyonic phase transition on the lattice</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.28281v1" target="_blank" rel="noopener noreferrer">[N20] Enhanced chiral gravitational waves from non-canonical axion inflation with homogeneous backreaction</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://www.prl.res.in/prl-eng/job_vacancies" target="_blank" rel="noopener noreferrer">[J1] PRL Job Vacancies and Fellowships: current cosmology, astrophysics, and physics opportunities page</a> <span>PRL Job Vacancies and Fellowships</span></li>
 <li><a href="https://www.tifr.res.in/daa/career.html" target="_blank" rel="noopener noreferrer">[J2] TIFR Astronomy and Astrophysics Careers: current cosmology, astrophysics, and physics opportunities page</a> <span>TIFR Astronomy and Astrophysics Careers</span></li>
 <li><a href="https://www.iucaa.in/en/opportunities" target="_blank" rel="noopener noreferrer">[J3] IUCAA Opportunities: current cosmology, astrophysics, and physics opportunities page</a> <span>IUCAA Opportunities</span></li>
