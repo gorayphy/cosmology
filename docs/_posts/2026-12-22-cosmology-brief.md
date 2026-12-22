@@ -1,59 +1,59 @@
 ---
 layout: default
 title: "Cosmology Digest"
-date: 2026-12-22T12:26:51.347874+05:30
-summary: "Latest research and opportunities in cosmology for researchers and students."
-run_time_ist: "12:26PM"
+date: 2026-12-22T21:30:31.823316+05:30
+summary: "Latest cosmology news, research updates, and job opportunities for researchers."
+run_time_ist: "9:30PM"
 ---
 
 <p class="site-link-wrap"><a class="site-link" href="{{ '/' | relative_url }}">Cosmology Brief</a></p>
 
-<h1 class="brief-run">Gemini Summary: 12:26PM</h1>
+<h1 class="brief-run">Gemini Summary: 9:30PM</h1>
 
 <hr class="brief-rule">
 
 <section class="digest-section">
 <h2>Cosmology News</h2>
 <ul class="digest-points">
-<li><p><strong>Topic:</strong> New research explores dark matter constraints from cosmological matter power reconstruction, impacting models beyond the standard CDM paradigm.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.32967v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> Dwarf galaxies are probed for dark matter distribution using circular velocity curves, offering insights into the nature of dark matter.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.34172v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> Primordial non-Gaussianities are investigated as a window into inflation dynamics, with potential imprints on the primordial bispectrum from field interactions.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.31351v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> A new theoretical framework connects dark matter properties to early galaxy formation and cosmic reionization observables.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> A theoretical model suggests the early universe might have possessed conditions conducive to time travel.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://phys.org/news/2026-12-early-universe-machines-theoretical.html" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> The South Pole Telescope has produced the most detailed map to date of matter distribution across the universe, potentially illuminating dark matter and particle mysteries.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.sciencedaily.com/releases/2026/12/261215010432.htm" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
 <section class="digest-section">
 <h2>Jobs and Fellowships</h2>
 <ul class="digest-points">
-<li><p><strong>Role/program:</strong> PRL Job Vacancies and Fellowships: current cosmology, astrophysics, and physics opportunities page for India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.prl.res.in/prl-eng/job_vacancies" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> TIFR Astronomy and Astrophysics Careers: current cosmology, astrophysics, and physics opportunities page for India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.tifr.res.in/daa/career.html" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> IUCAA Opportunities: current cosmology, astrophysics, and physics opportunities page for India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.iucaa.in/en/opportunities" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> HRI Physics Postdoctoral Fellowships: current cosmology, astrophysics, and physics opportunities page for India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.hri.res.in/academics/physics/pdf-fellowships/" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Joint TDLI–Sorbonne University Postdoctoral Fellowship in Particle Physics, Astroparticle Physics, Gravitation and Cosmology at Tsung-Dao Lee Inst., Shanghai.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3246017" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Postdoctoral Research Fellow in Cosmology at Oslo U.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3245994" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> DIAS Research Fellowship in Theoretical Physics 2027 at Dublin Institute for Advanced Studies.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3243887" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Research Associate in Experimental Particle and Astroparticle Physics at King&#x27;s Coll. London.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3243377" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
 <details class="sources-considered">
 <summary>Sources considered</summary>
 <ul>
-<li><a href="https://arxiv.org/abs/2612.32967v1" target="_blank" rel="noopener noreferrer">[N1] Dark Matter Constraints from Cosmological Matter Power Reconstruction</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.34172v1" target="_blank" rel="noopener noreferrer">[N2] Mass Modeling of MaNGA-Selected Dwarf Galaxies</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.31351v1" target="_blank" rel="noopener noreferrer">[N3] Primordial Non-Gaussianity from the Open EFT of Inflation: from Theory to Observations</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.34162v1" target="_blank" rel="noopener noreferrer">[N4] Thermal Higgs Effects in ALP Cogenesis</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.33964v1" target="_blank" rel="noopener noreferrer">[N5] Holographic warm inflation: an explicit model and its confrontation with the CMB</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.33782v1" target="_blank" rel="noopener noreferrer">[N6] Self-Interacting Dark Matter in the First Billion Years</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.33562v1" target="_blank" rel="noopener noreferrer">[N7] Electromagnetic field in plasma Cosmology with a cosmological constant</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.31707v1" target="_blank" rel="noopener noreferrer">[N8] Bayesian inference of multifrequency dust polarisation maps with scattering transform statistics</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.33804v1" target="_blank" rel="noopener noreferrer">[N9] Post-Inflationary Solitons: Profiles and Properties</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.33554v1" target="_blank" rel="noopener noreferrer">[N10] Optical Signatures of Black-Bounce Spacetimes in Modified Gravity</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.31535v1" target="_blank" rel="noopener noreferrer">[N11] Real-space convolution for precision cosmology</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.31505v1" target="_blank" rel="noopener noreferrer">[N12] Discovery of a compact 12,000 solar mass perturber in a quasar lens</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe" target="_blank" rel="noopener noreferrer">[N13] New Study Suggests Looking for Dark Matter in the Very Early Universe</a> <span>Universe Today</span></li>
-<li><a href="https://phys.org/news/2026-12-early-universe-machines-theoretical.html" target="_blank" rel="noopener noreferrer">[N14] The early universe may have created its own time machines, according to a new theoretical model</a> <span>Phys.org Astronomy and Space</span></li>
-<li><a href="https://arxiv.org/abs/2612.34115v1" target="_blank" rel="noopener noreferrer">[N15] Krylov complexity in three-field inflation</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.33604v1" target="_blank" rel="noopener noreferrer">[N16] The chaotic metric near an extremely compact object</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.33501v1" target="_blank" rel="noopener noreferrer">[N17] An absolute continuity extension principle for Einstein--Maxwell--charged scalar field system with finite terminal Doppler exponent</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.31326v1" target="_blank" rel="noopener noreferrer">[N18] Efficient and Accurate Galaxy Catalogs with Massless Aggregation Particles (MAPs)</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.34035v1" target="_blank" rel="noopener noreferrer">[N19] Black hole solution and its thermodynamic properties in $f(R)$ gravity with generalized entropy</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.33847v1" target="_blank" rel="noopener noreferrer">[N20] Classical exact solutions for a FRW in chiral like cosmology with power law potentials</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe" target="_blank" rel="noopener noreferrer">[N1] New Study Suggests Looking for Dark Matter in the Very Early Universe</a> <span>Universe Today</span></li>
+<li><a href="https://phys.org/news/2026-12-early-universe-machines-theoretical.html" target="_blank" rel="noopener noreferrer">[N2] The early universe may have created its own time machines, according to a new theoretical model</a> <span>Phys.org Astronomy and Space</span></li>
+<li><a href="https://arxiv.org/list/astro-ph.CO/recent" target="_blank" rel="noopener noreferrer">[N3] arXiv astro-ph.CO: current cosmology news source</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/list/gr-qc/recent" target="_blank" rel="noopener noreferrer">[N4] arXiv gr-qc Cosmology Search: current cosmology news source</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://www.sciencedaily.com/releases/2026/12/261215010432.htm" target="_blank" rel="noopener noreferrer">[N5] South Pole Telescope reveals the clearest map yet of the invisible universe</a> <span>ScienceDaily Space and Time</span></li>
+<li><a href="https://www.sciencedaily.com/releases/2026/12/261213035426.htm" target="_blank" rel="noopener noreferrer">[N6] Supermassive black holes may be hurtling through galaxies at millions of miles an hour</a> <span>ScienceDaily Space and Time</span></li>
+<li><a href="https://phys.org/news/2026-12-radio-survey-reveals-distant-universe.html" target="_blank" rel="noopener noreferrer">[N7] New radio survey reveals distant parts of the universe never seen before</a> <span>Phys.org Astronomy and Space</span></li>
+<li><a href="https://science.nasa.gov/universe/" target="_blank" rel="noopener noreferrer">[N8] NASA Universe: current cosmology news source</a> <span>NASA Universe</span></li>
+<li><a href="https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/" target="_blank" rel="noopener noreferrer">[N9] APOD: 2026 December 22 – Stars Dance and Sing with Gaia</a> <span>NASA News Releases</span></li>
+<li><a href="https://phys.org/news/2026-12-euclid-stellar-streams-milky-halo.html" target="_blank" rel="noopener noreferrer">[N10] Euclid spots 10 possible new stellar streams in the Milky Way halo</a> <span>Phys.org Astronomy and Space</span></li>
+<li><a href="https://www.sciencedaily.com/releases/2026/12/261219225145.htm" target="_blank" rel="noopener noreferrer">[N11] James Webb’s mysterious Little Red Dots may not be what we thought</a> <span>ScienceDaily Space and Time</span></li>
+<li><a href="https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/" target="_blank" rel="noopener noreferrer">[N12] APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy</a> <span>NASA News Releases</span></li>
+<li><a href="https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form" target="_blank" rel="noopener noreferrer">[N13] Evidence stacks up: Webb details some of first stars to form</a> <span>ESA Top News</span></li>
+<li><a href="https://www.universetoday.com/articles/top-skywatching-events-for-2027" target="_blank" rel="noopener noreferrer">[N14] Top Skywatching Events for 2027</a> <span>Universe Today</span></li>
+<li><a href="https://www.universetoday.com/articles/why-parasitic-space-aliens-could-be-the-real-grinches" target="_blank" rel="noopener noreferrer">[N15] Why Parasitic Space Aliens Could Be The Real Grinches</a> <span>Universe Today</span></li>
+<li><a href="https://www.universetoday.com/articles/samples-suggest-that-meteorite-im1-was-part-of-an-interstellar-object" target="_blank" rel="noopener noreferrer">[N16] Samples Suggest that Meteorite IM1 was Part of an Interstellar Object</a> <span>Universe Today</span></li>
+<li><a href="https://www.universetoday.com/articles/spacex-catches-starship-booster-setting-stage-for-a-rocket-milestone" target="_blank" rel="noopener noreferrer">[N17] SpaceX Catches Starship Booster, Setting Stage for a Rocket Milestone</a> <span>Universe Today</span></li>
+<li><a href="https://www.universetoday.com/articles/asteroid-bennu-delivered-the-missing-pieces-of-lifes-energy-molecule" target="_blank" rel="noopener noreferrer">[N18] Asteroid Bennu Delivered the Missing Pieces of Life’s Energy Molecule</a> <span>Universe Today</span></li>
+<li><a href="https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html" target="_blank" rel="noopener noreferrer">[N19] Gravitational wave discoveries reveal black hole mysteries</a> <span>Phys.org Astronomy and Space</span></li>
+<li><a href="https://phys.org/news/2026-12-images-roman-telescope-bright-future.html" target="_blank" rel="noopener noreferrer">[N20] First images from Roman telescope foretell bright future</a> <span>Phys.org Astronomy and Space</span></li>
 <li><a href="https://www.prl.res.in/prl-eng/job_vacancies" target="_blank" rel="noopener noreferrer">[J1] PRL Job Vacancies and Fellowships: current cosmology, astrophysics, and physics opportunities page</a> <span>PRL Job Vacancies and Fellowships</span></li>
 <li><a href="https://www.tifr.res.in/daa/career.html" target="_blank" rel="noopener noreferrer">[J2] TIFR Astronomy and Astrophysics Careers: current cosmology, astrophysics, and physics opportunities page</a> <span>TIFR Astronomy and Astrophysics Careers</span></li>
 <li><a href="https://www.iucaa.in/en/opportunities" target="_blank" rel="noopener noreferrer">[J3] IUCAA Opportunities: current cosmology, astrophysics, and physics opportunities page</a> <span>IUCAA Opportunities</span></li>
@@ -94,11 +94,11 @@ run_time_ist: "12:26PM"
 <li><a href="https://inspirehep.net/jobs/3245554" target="_blank" rel="noopener noreferrer">[J38] Expressions of interest for a Postdoctoral position</a> <span>INSPIRE HEP Jobs API</span></li>
 <li><a href="https://inspirehep.net/jobs/3245564" target="_blank" rel="noopener noreferrer">[J39] Research Fellow in Dark Energy Cosmology</a> <span>INSPIRE HEP Jobs API</span></li>
 <li><a href="https://www.jsps.go.jp/english/e-fellow/" target="_blank" rel="noopener noreferrer">[J40] JSPS Postdoctoral Fellowship: current cosmology, astrophysics, and physics opportunities page</a> <span>JSPS Postdoctoral Fellowship</span></li>
-<li><a href="https://inspirehep.net/jobs/3244077" target="_blank" rel="noopener noreferrer">[J41] Postdoc in high-energy particle and nuclear physics</a> <span>INSPIRE HEP Jobs API</span></li>
-<li><a href="https://inspirehep.net/jobs/3246011" target="_blank" rel="noopener noreferrer">[J42] Theoretical Particle Physics - Flavour Physics</a> <span>INSPIRE HEP Jobs API</span></li>
-<li><a href="https://inspirehep.net/jobs/3246012" target="_blank" rel="noopener noreferrer">[J43] PhD position in cosmology</a> <span>INSPIRE HEP Jobs API</span></li>
-<li><a href="https://inspirehep.net/jobs/3243882" target="_blank" rel="noopener noreferrer">[J44] PhD student - Multi-messenger Cosmology</a> <span>INSPIRE HEP Jobs API</span></li>
-<li><a href="https://inspirehep.net/jobs/3245555" target="_blank" rel="noopener noreferrer">[J45] Expressions of interest for a Doctoral position</a> <span>INSPIRE HEP Jobs API</span></li>
+<li><a href="https://inspirehep.net/jobs/3245555" target="_blank" rel="noopener noreferrer">[J41] Expressions of interest for a Doctoral position</a> <span>INSPIRE HEP Jobs API</span></li>
+<li><a href="https://inspirehep.net/jobs/3244077" target="_blank" rel="noopener noreferrer">[J42] Postdoc in high-energy particle and nuclear physics</a> <span>INSPIRE HEP Jobs API</span></li>
+<li><a href="https://inspirehep.net/jobs/3246011" target="_blank" rel="noopener noreferrer">[J43] Theoretical Particle Physics - Flavour Physics</a> <span>INSPIRE HEP Jobs API</span></li>
+<li><a href="https://inspirehep.net/jobs/3246012" target="_blank" rel="noopener noreferrer">[J44] PhD position in cosmology</a> <span>INSPIRE HEP Jobs API</span></li>
+<li><a href="https://inspirehep.net/jobs/3243882" target="_blank" rel="noopener noreferrer">[J45] PhD student - Multi-messenger Cosmology</a> <span>INSPIRE HEP Jobs API</span></li>
 <li><a href="https://inspirehep.net/jobs/3244776" target="_blank" rel="noopener noreferrer">[J46] Postdoc in BSM phenomenology with quantum sensing</a> <span>INSPIRE HEP Jobs API</span></li>
 <li><a href="https://www.ictp.it/opportunities" target="_blank" rel="noopener noreferrer">[J47] ICTP Opportunities: current cosmology, astrophysics, and physics opportunities page</a> <span>ICTP Opportunities</span></li>
 <li><a href="https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship" target="_blank" rel="noopener noreferrer">[J48] Humboldt Research Fellowship: current cosmology, astrophysics, and physics opportunities page</a> <span>Humboldt Research Fellowship</span></li>
