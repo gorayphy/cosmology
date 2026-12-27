@@ -1,23 +1,23 @@
 ---
 layout: default
 title: "Cosmology Digest"
-date: 2026-12-27T11:49:59.800972+05:30
+date: 2026-12-27T21:00:22.000133+05:30
 summary: "Recent research highlights and job opportunities for cosmology researchers."
-run_time_ist: "11:49AM"
+run_time_ist: "9:00PM"
 ---
 
 <p class="site-link-wrap"><a class="site-link" href="{{ '/' | relative_url }}">Cosmology Brief</a></p>
 
-<h1 class="brief-run">Gemini Summary: 11:49AM</h1>
+<h1 class="brief-run">Gemini Summary: 9:00PM</h1>
 
 <hr class="brief-rule">
 
 <section class="digest-section">
 <h2>Cosmology News</h2>
 <ul class="digest-points">
-<li><p><strong>Topic:</strong> A thermodynamic representation of dark energy is explored, linking its evolution to the first law of thermodynamics.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.41105v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> A joint Alcock-Paczyński and Etherington test is proposed to probe cosmological distances using baryon acoustic oscillations.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.40706v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> Nonlocal scalar coherence is presented as a potential common origin for both cosmic inflation and late-time acceleration.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.41327v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> A single scalar field&#x27;s nonlocal coherence energy may explain both cosmic inflation and late-time acceleration.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.41327v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> A macroscopic thermodynamic representation of dynamical dark energy is explored using Bayesian constraints and Planck distance priors.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.41105v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> Differential Alcock-Paczyński-Ethrington tests are introduced for joint geometric consistency analysis of cosmological distances.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.40706v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
@@ -28,32 +28,35 @@ run_time_ist: "11:49AM"
 <li><p><strong>Role/program:</strong> TIFR Astronomy and Astrophysics Careers: current cosmology, astrophysics, and physics opportunities page.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.tifr.res.in/daa/career.html" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 <li><p><strong>Role/program:</strong> IUCAA Opportunities: current cosmology, astrophysics, and physics opportunities page.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.iucaa.in/en/opportunities" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 <li><p><strong>Role/program:</strong> HRI Physics Postdoctoral Fellowships: current cosmology, astrophysics, and physics opportunities page.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.hri.res.in/academics/physics/pdf-fellowships/" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Academic Jobs Online Cosmology: current cosmology, astrophysics, and physics opportunities page.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://academicjobsonline.org/ajo/physics/Cosmology" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> ANRF National Post Doctoral Fellowship: current cosmology, astrophysics, and physics opportunities page.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://anrfonline.in/ANRF/npdf" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> IUCAA Faculty Openings: current cosmology, astrophysics, and physics opportunities page.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.iucaa.in/en/opportunities/faculty-openings" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
 <details class="sources-considered">
 <summary>Sources considered</summary>
 <ul>
-<li><a href="https://arxiv.org/abs/2612.41105v1" target="_blank" rel="noopener noreferrer">[N1] A Macroscopic Thermodynamic Representation of Dynamical Dark Energy: Bayesian Constraints from Late-Time Data and Planck Distance Priors</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.40706v1" target="_blank" rel="noopener noreferrer">[N2] Differential Alcock-Paczyński-Ethrington tests: Joint analysis using a Gaussian Process based semi-parametric approach</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.41327v1" target="_blank" rel="noopener noreferrer">[N3] Nonlocal Scalar Coherence as a Common Source of Inflation and Late-Time Acceleration</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.41327v1" target="_blank" rel="noopener noreferrer">[N1] Nonlocal Scalar Coherence as a Common Source of Inflation and Late-Time Acceleration</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.41105v1" target="_blank" rel="noopener noreferrer">[N2] A Macroscopic Thermodynamic Representation of Dynamical Dark Energy: Bayesian Constraints from Late-Time Data and Planck Distance Priors</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.40706v1" target="_blank" rel="noopener noreferrer">[N3] Differential Alcock-Paczyński-Ethrington tests: Joint analysis using a Gaussian Process based semi-parametric approach</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.40664v1" target="_blank" rel="noopener noreferrer">[N4] Scalar-Induced Gravitational Waves from the Reheating of Multimodal, Spinning Primordial Black Holes</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.40811v1" target="_blank" rel="noopener noreferrer">[N5] Linear perturbations, fifth-force bounds and structure growth in axion-monopole interacting dark energy</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.40305v1" target="_blank" rel="noopener noreferrer">[N6] Multi-Tracer Analysis of Galaxy Clustering and the Kinetic Sunyaev-Zel&#x27;dovich Effect for Future Cosmological Surveys</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.41087v1" target="_blank" rel="noopener noreferrer">[N7] Gravitational waveforms from resonant bound orbits around a hairy Kerr black hole</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.40178v1" target="_blank" rel="noopener noreferrer">[N8] On the Observability of a Covariant Natural UV Cutoff in Primordial Power Spectra</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.41452v1" target="_blank" rel="noopener noreferrer">[N9] Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.41196v1" target="_blank" rel="noopener noreferrer">[N10] Exothermic Scalar Dark Matter from $A_4\times U(1)_D$ Symmetry Breaking</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.41190v1" target="_blank" rel="noopener noreferrer">[N11] A Gauge Theory Correspondence for the Perturbed Universe</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.41144v1" target="_blank" rel="noopener noreferrer">[N12] Thermodynamic and dynamical instability of the Canfora-Maeda black hole</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.40422v1" target="_blank" rel="noopener noreferrer">[N13] Measuring the redshift derivatives of cosmic distances using baryon acoustic oscillations</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.39093v1" target="_blank" rel="noopener noreferrer">[N14] Light-cone effects on the non-Gaussian HI 21-cm signal during Cosmic Dawn</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.41312v1" target="_blank" rel="noopener noreferrer">[N15] Accelerating, Rotating Eight-Charge Dyonic AdS Black Holes in Gauged STU Supergravity</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.41294v1" target="_blank" rel="noopener noreferrer">[N16] A Sharp Threshold for Extremal Characteristic Gluing</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.41271v1" target="_blank" rel="noopener noreferrer">[N17] And spacetime emerges as already being</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.41158v1" target="_blank" rel="noopener noreferrer">[N18] Horizon-resolved spectroscopy of rotating multicenter Kaluza-Klein black holes</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.39898v1" target="_blank" rel="noopener noreferrer">[N19] The Core-Cusp Problem and the Cascading Dark Matter Tower</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.39677v1" target="_blank" rel="noopener noreferrer">[N20] Supermassive Black Hole--Fuzzy Dark Matter Soliton Binary System</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.40305v1" target="_blank" rel="noopener noreferrer">[N5] Multi-Tracer Analysis of Galaxy Clustering and the Kinetic Sunyaev-Zel&#x27;dovich Effect for Future Cosmological Surveys</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.40811v1" target="_blank" rel="noopener noreferrer">[N6] Linear perturbations, fifth-force bounds and structure growth in axion-monopole interacting dark energy</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.40178v1" target="_blank" rel="noopener noreferrer">[N7] On the Observability of a Covariant Natural UV Cutoff in Primordial Power Spectra</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.41452v1" target="_blank" rel="noopener noreferrer">[N8] Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.41196v1" target="_blank" rel="noopener noreferrer">[N9] Exothermic Scalar Dark Matter from $A_4\times U(1)_D$ Symmetry Breaking</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.41190v1" target="_blank" rel="noopener noreferrer">[N10] A Gauge Theory Correspondence for the Perturbed Universe</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.41144v1" target="_blank" rel="noopener noreferrer">[N11] Thermodynamic and dynamical instability of the Canfora-Maeda black hole</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.39093v1" target="_blank" rel="noopener noreferrer">[N12] Light-cone effects on the non-Gaussian HI 21-cm signal during Cosmic Dawn</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.41312v1" target="_blank" rel="noopener noreferrer">[N13] Accelerating, Rotating Eight-Charge Dyonic AdS Black Holes in Gauged STU Supergravity</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.41294v1" target="_blank" rel="noopener noreferrer">[N14] A Sharp Threshold for Extremal Characteristic Gluing</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.41271v1" target="_blank" rel="noopener noreferrer">[N15] And spacetime emerges as already being</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.41158v1" target="_blank" rel="noopener noreferrer">[N16] Horizon-resolved spectroscopy of rotating multicenter Kaluza-Klein black holes</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.41087v1" target="_blank" rel="noopener noreferrer">[N17] Gravitational waveforms from resonant bound orbits around a hairy Kerr black hole</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.39898v1" target="_blank" rel="noopener noreferrer">[N18] The Core-Cusp Problem and the Cascading Dark Matter Tower</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.39677v1" target="_blank" rel="noopener noreferrer">[N19] Supermassive Black Hole--Fuzzy Dark Matter Soliton Binary System</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.39354v1" target="_blank" rel="noopener noreferrer">[N20] ALP-meson phenomenology: mixing, decays and scattering amplitudes</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://www.prl.res.in/prl-eng/job_vacancies" target="_blank" rel="noopener noreferrer">[J1] PRL Job Vacancies and Fellowships: current cosmology, astrophysics, and physics opportunities page</a> <span>PRL Job Vacancies and Fellowships</span></li>
 <li><a href="https://www.tifr.res.in/daa/career.html" target="_blank" rel="noopener noreferrer">[J2] TIFR Astronomy and Astrophysics Careers: current cosmology, astrophysics, and physics opportunities page</a> <span>TIFR Astronomy and Astrophysics Careers</span></li>
 <li><a href="https://www.iucaa.in/en/opportunities" target="_blank" rel="noopener noreferrer">[J3] IUCAA Opportunities: current cosmology, astrophysics, and physics opportunities page</a> <span>IUCAA Opportunities</span></li>
