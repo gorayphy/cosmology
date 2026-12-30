@@ -1,60 +1,62 @@
 ---
 layout: default
 title: "Cosmology Digest"
-date: 2026-12-30T02:55:42.798653+05:30
-summary: "Latest cosmology research and job opportunities for researchers and students."
-run_time_ist: "2:55AM"
+date: 2026-12-30T12:31:48.935100+05:30
+summary: "Latest research and opportunities in cosmology for researchers and students."
+run_time_ist: "12:31PM"
 ---
 
 <p class="site-link-wrap"><a class="site-link" href="{{ '/' | relative_url }}">Cosmology Brief</a></p>
 
-<h1 class="brief-run">Gemini Summary: 2:55AM</h1>
+<h1 class="brief-run">Gemini Summary: 12:31PM</h1>
 
 <hr class="brief-rule">
 
 <section class="digest-section">
 <h2>Cosmology News</h2>
 <ul class="digest-points">
-<li><p><strong>Topic:</strong> Type Ia supernovae are being investigated as standard candles for the early Universe, probing their behavior in metal-poor stellar populations.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.45302v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> Modified gravity theories are being tested on cosmological scales using 21 cm signals from the late Universe.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.44700v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> The possibility of interpreting late-time cosmic acceleration as a Steady State attractor is being explored.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.44712v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> Extrahilltop inflation models are proposed, based on the effective potential for the Wilson-line phase of a five-dimensional U(1) gauge theory.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.46085v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> The applicability of the standard candle relation for Type Ia supernovae in the early, metal-poor Universe is investigated.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.45302v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> Broadband constraints on axion-like particle dark matter are derived from the Coma cluster radio halo, with prospects for the SKA.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.46947v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
 <section class="digest-section">
 <h2>Jobs and Fellowships</h2>
 <ul class="digest-points">
-<li><p><strong>Role/program:</strong> Joint TDLI–Sorbonne University Postdoctoral Fellowship in Particle Physics, Astroparticle Physics, Gravitation and Cosmology at Tsung-Dao Lee Institute.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3246017" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> Assistant Professor (Tenure Track) in Theoretical Particle Physics at Université de Montréal.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3248225" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> Postdoctoral Research Associate at Columbia University.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3246592" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Joint TDLI–Sorbonne University Postdoctoral Fellowship in Particle Physics, Astroparticle Physics, Gravitation and Cosmology at Tsung-Dao Lee Inst., Shanghai.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3246017" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Assistant Professor (Tenure Track) in Theoretical Particle Physics at U. Montreal.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3248225" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Postdoctoral Research Associate at Columbia U.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3246592" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 <li><p><strong>Role/program:</strong> PhD Positions in Theoretical Particle Physics at Aliah University, Kolkata, India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3246563" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> PRL Job Vacancies and Fellowships: current cosmology, astrophysics, and physics opportunities page.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.prl.res.in/prl-eng/job_vacancies" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> PRL Job Vacancies and Fellowships: current cosmology, astrophysics, and physics opportunities page for India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.prl.res.in/prl-eng/job_vacancies" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> TIFR Astronomy and Astrophysics Careers: current cosmology, astrophysics, and physics opportunities page for India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.tifr.res.in/daa/career.html" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> IUCAA Opportunities: current cosmology, astrophysics, and physics opportunities page for India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.iucaa.in/en/opportunities" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
 <details class="sources-considered">
 <summary>Sources considered</summary>
 <ul>
-<li><a href="https://arxiv.org/abs/2612.45302v1" target="_blank" rel="noopener noreferrer">[N1] A standard candle two billion years after the Big Bang</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.44700v1" target="_blank" rel="noopener noreferrer">[N2] Testing modified gravity on cosmological scales using 21 cm signals from late Universe</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.45389v1" target="_blank" rel="noopener noreferrer">[N3] Alert-Driven Triggering in Multiplexed Spectroscopic Surveys for Type Ia Supernova Cosmology</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.44712v1" target="_blank" rel="noopener noreferrer">[N4] Can the late time cosmic acceleration be interpreted as a Steady State attractor?</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.42208v1" target="_blank" rel="noopener noreferrer">[N5] Probing Cosmic Parity Violation with Intrinsic Alignments of DESI DR1 Luminous Red Galaxies</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.44788v1" target="_blank" rel="noopener noreferrer">[N6] Calibration Precision of a High-Impedance Receiver in the 21-cm Global Spectrum Experiment</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.44622v1" target="_blank" rel="noopener noreferrer">[N7] Testing inhomogeneous Einstein-de Sitter and dynamical dark energy cosmologies with cosmic chronometers</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.42703v1" target="_blank" rel="noopener noreferrer">[N8] Late-time parity violation in tracer clustering</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.44964v1" target="_blank" rel="noopener noreferrer">[N9] Inflationary Bispectrum with a Massive Triangle Loop</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.44711v1" target="_blank" rel="noopener noreferrer">[N10] Scotogenic Dark Matter under Kination: Muon Collider Signatures</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.44454v1" target="_blank" rel="noopener noreferrer">[N11] Resonant non-abelian vector dark matter and indirect detection</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.44218v1" target="_blank" rel="noopener noreferrer">[N12] Thermal wash-in leptogenesis from PQ breaking sector</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://www.sciencedaily.com/releases/2026/12/261222065127.htm" target="_blank" rel="noopener noreferrer">[N13] Strange distortions in cosmic light could unmask dark matter</a> <span>ScienceDaily Space and Time</span></li>
-<li><a href="https://arxiv.org/abs/2612.45117v1" target="_blank" rel="noopener noreferrer">[N14] A further connection between gravity and thermodynamics</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.45091v1" target="_blank" rel="noopener noreferrer">[N15] Gravitational Memory from Quantum Mechanics: Generalized Scarf profiles with exact solutions</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.44973v1" target="_blank" rel="noopener noreferrer">[N16] Novel orbital structures and repulsive effects induced by spindle deformation of Kerr</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.44841v1" target="_blank" rel="noopener noreferrer">[N17] General relativistic effects on the orbit of S301 near Sgr A* and challenges in tests of black hole &quot;no-hair&quot; theorem</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.42475v1" target="_blank" rel="noopener noreferrer">[N18] Constraints on Scale-Dependent $A_{\rm{L}}(\ell)$ from Planck and ACT DR6: Phenomenological Exploration and Insights from Combined CMB and Lensing Probes</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.45021v1" target="_blank" rel="noopener noreferrer">[N19] The Nishikawa line of charged AdS black holes from radial distribution functions</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.44998v1" target="_blank" rel="noopener noreferrer">[N20] Nonexistence of smooth stationary vacuum multi-black-hole configurations</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.46085v1" target="_blank" rel="noopener noreferrer">[N1] Extrahilltop Inflation</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.45302v1" target="_blank" rel="noopener noreferrer">[N2] A standard candle two billion years after the Big Bang</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.46947v1" target="_blank" rel="noopener noreferrer">[N3] Broadband constraints on axion-like particle dark matter from the Coma cluster radio halo and prospects for the SKA</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.46103v1" target="_blank" rel="noopener noreferrer">[N4] Joint constraints on the epoch of reionization from the cosmic microwave background and 21-cm global signal</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.45430v1" target="_blank" rel="noopener noreferrer">[N5] How virtual tau leptons hide large primordial lepton flavor asymmetries</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.46982v1" target="_blank" rel="noopener noreferrer">[N6] Generalized Unimodular Gravity</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.44700v1" target="_blank" rel="noopener noreferrer">[N7] Testing modified gravity on cosmological scales using 21 cm signals from late Universe</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.46597v1" target="_blank" rel="noopener noreferrer">[N8] Blind full-sky reconstruction of Galactic synchrotron polarization from Planck PR4 data with GNILC</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.46008v1" target="_blank" rel="noopener noreferrer">[N9] Probing neutrino self-interactions with post-reionization 21 cm signals from future neutral-hydrogen intensity mapping experiments</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.45389v1" target="_blank" rel="noopener noreferrer">[N10] Alert-Driven Triggering in Multiplexed Spectroscopic Surveys for Type Ia Supernova Cosmology</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.44712v1" target="_blank" rel="noopener noreferrer">[N11] Can the late time cosmic acceleration be interpreted as a Steady State attractor?</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.46735v1" target="_blank" rel="noopener noreferrer">[N12] Quasinormal modes and gravitational lensing of the Letelier BH with cosmological constant surrounded by a quintessence-like field</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.46598v1" target="_blank" rel="noopener noreferrer">[N13] Four-derivative corrections to doubly rotating charged black holes in 5D minimal ungauged supergravity</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.44788v1" target="_blank" rel="noopener noreferrer">[N14] Calibration Precision of a High-Impedance Receiver in the 21-cm Global Spectrum Experiment</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.47062v1" target="_blank" rel="noopener noreferrer">[N15] Polymer dynamics of a modified Bianchi-I universe with polymer matter</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.46943v1" target="_blank" rel="noopener noreferrer">[N16] The sine-Gordon model at fixed dimensionless temperature and the sign-switching $Λ_{\rm s}$ cosmology</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.46740v1" target="_blank" rel="noopener noreferrer">[N17] Black hole energy extraction through massive fermions in Poincaré gauge theory</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.46711v1" target="_blank" rel="noopener noreferrer">[N18] Homogeneous Gödel-Type Solutions in Scalar-Gauss-Bonnet Gravity</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.46674v1" target="_blank" rel="noopener noreferrer">[N19] Higher-order spectrum of fermionic quasi-bound states around a Kerr-Newman black hole</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.46664v1" target="_blank" rel="noopener noreferrer">[N20] Timelike tilted circular orbits around Kerr black holes, orbital precession frequencies and observational features</a> <span>arXiv gr-qc Cosmology Search</span></li>
 <li><a href="https://www.prl.res.in/prl-eng/job_vacancies" target="_blank" rel="noopener noreferrer">[J1] PRL Job Vacancies and Fellowships: current cosmology, astrophysics, and physics opportunities page</a> <span>PRL Job Vacancies and Fellowships</span></li>
 <li><a href="https://www.tifr.res.in/daa/career.html" target="_blank" rel="noopener noreferrer">[J2] TIFR Astronomy and Astrophysics Careers: current cosmology, astrophysics, and physics opportunities page</a> <span>TIFR Astronomy and Astrophysics Careers</span></li>
 <li><a href="https://www.iucaa.in/en/opportunities" target="_blank" rel="noopener noreferrer">[J3] IUCAA Opportunities: current cosmology, astrophysics, and physics opportunities page</a> <span>IUCAA Opportunities</span></li>
