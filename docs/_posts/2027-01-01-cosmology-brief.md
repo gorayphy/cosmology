@@ -1,62 +1,60 @@
 ---
 layout: default
 title: "Cosmology Digest"
-date: 2027-01-01T02:29:15.949966+05:30
+date: 2027-01-01T12:58:48.331135+05:30
 summary: "Latest cosmology research and job opportunities for researchers and students."
-run_time_ist: "2:29AM"
+run_time_ist: "12:58PM"
 ---
 
 <p class="site-link-wrap"><a class="site-link" href="{{ '/' | relative_url }}">Cosmology Brief</a></p>
 
-<h1 class="brief-run">Gemini Summary: 2:29AM</h1>
+<h1 class="brief-run">Gemini Summary: 12:58PM</h1>
 
 <hr class="brief-rule">
 
 <section class="digest-section">
 <h2>Cosmology News</h2>
 <ul class="digest-points">
-<li><p><strong>Topic:</strong> New constraints and forecasts on decaying dark matter models are presented, improving sensitivity to dark matter properties.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.47635v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> Explosive cosmic winds from young stars may explain the abundance of bright galaxies observed by JWST in the early universe.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.sciencedaily.com/releases/2026/12/261214215238.htm" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> Broadband radio observations of the Coma cluster provide new limits on axion-like particle dark matter.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.46947v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> A non-parametric test of the cosmic distance duality relation at high redshift is presented using artificial neural networks and DES supernovae data.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.50629v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> &quot;Cosmic-web sirens&quot; are introduced to reconstruct the cosmic web for precision gravitational-wave cosmology, improving upon standard dark-siren analyses.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.50622v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> Primordial magnetic fields are explored through the reheating conductivity gap, offering a probe of the early universe.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.51124v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
 <section class="digest-section">
 <h2>Jobs and Fellowships</h2>
 <ul class="digest-points">
-<li><p><strong>Role/program:</strong> Joint TDLI–Sorbonne University Postdoctoral Fellowship in Particle Physics, Astroparticle Physics, Gravitation and Cosmology, global opportunities.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3246017" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> Assistant Professor (Tenure Track) in Theoretical Particle Physics at U. Montreal, global opportunities.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3248225" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> Postdoctoral Research Associate at Columbia U., global opportunities.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3246592" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Joint TDLI–Sorbonne University Postdoctoral Fellowship in Particle Physics, Astroparticle Physics, Gravitation and Cosmology at Tsung-Dao Lee Institute.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3246017" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Assistant Professor (Tenure Track) in Theoretical Particle Physics at Université de Montréal.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3248225" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Postdoctoral Research Associate at Columbia University.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3246592" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 <li><p><strong>Role/program:</strong> PhD Positions in Theoretical Particle Physics at Aliah University, Kolkata, India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3246563" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> PRL Job Vacancies and Fellowships, current opportunities page for India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.prl.res.in/prl-eng/job_vacancies" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> TIFR Astronomy and Astrophysics Careers, current opportunities page for India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.tifr.res.in/daa/career.html" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> IUCAA Opportunities, current opportunities page for India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.iucaa.in/en/opportunities" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> PRL Job Vacancies and Fellowships: current cosmology, astrophysics, and physics opportunities page for India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.prl.res.in/prl-eng/job_vacancies" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
 <details class="sources-considered">
 <summary>Sources considered</summary>
 <ul>
-<li><a href="https://arxiv.org/abs/2612.47635v1" target="_blank" rel="noopener noreferrer">[N1] Constraints and forecasts on the lifetime and fraction of decaying dark matter from Planck, DESI, Pantheon+ and future redshift-space distortions</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.48375v1" target="_blank" rel="noopener noreferrer">[N2] Bootstrapping tensor non-Gaussianities from massive spinning fields during inflation</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.48078v1" target="_blank" rel="noopener noreferrer">[N3] Galactic microlensing constraints on extended dark objects</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.47221v1" target="_blank" rel="noopener noreferrer">[N4] Enhancement of Supermassive Black Hole Production from Dissipative Dark Matter</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.46947v1" target="_blank" rel="noopener noreferrer">[N5] Broadband constraints on axion-like particle dark matter from the Coma cluster radio halo and prospects for the SKA</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://www.sciencedaily.com/releases/2026/12/261214215238.htm" target="_blank" rel="noopener noreferrer">[N6] Explosive cosmic winds could solve one of James Webb’s biggest mysteries</a> <span>ScienceDaily Space and Time</span></li>
-<li><a href="https://arxiv.org/abs/2612.48942v1" target="_blank" rel="noopener noreferrer">[N7] Gravitational Baryogenesis from GUP-Modified Thermodynamics in the Early Universe</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.47212v1" target="_blank" rel="noopener noreferrer">[N8] Self-Supervised Contrastive Learning of DESI Quasar Spectra</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.46982v1" target="_blank" rel="noopener noreferrer">[N9] Generalized Unimodular Gravity</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.49017v1" target="_blank" rel="noopener noreferrer">[N10] Cosmological large-scale structure: field-level forward model</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.48693v1" target="_blank" rel="noopener noreferrer">[N11] Energy of test particles and black holes with a cosmological constant</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.47209v1" target="_blank" rel="noopener noreferrer">[N12] First-Order Phase Transitions in Large-$N_{c}$ Yang-Mills from Holography</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.46597v1" target="_blank" rel="noopener noreferrer">[N13] Blind full-sky reconstruction of Galactic synchrotron polarization from Planck PR4 data with GNILC</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.49082v1" target="_blank" rel="noopener noreferrer">[N14] Improving neutrino mass constraints with a compressed marked bispectrum</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.48947v1" target="_blank" rel="noopener noreferrer">[N15] Black-Hole and Expanding-Universe Regimes of Light in a Space-Time-Periodic Medium</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.48451v1" target="_blank" rel="noopener noreferrer">[N16] Open dynamics of inflationary perturbations: A general Gaussian time-local framework</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.49144v1" target="_blank" rel="noopener noreferrer">[N17] Spacetime states, temporal entanglement and the Unruh effect</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.49115v1" target="_blank" rel="noopener noreferrer">[N18] Precision cosmological inference with the one-loop galaxy bispectrum in redshift space</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.48761v1" target="_blank" rel="noopener noreferrer">[N19] Prompt Response of Kerr Black Holes from Branch Cuts of the Retarded Green&#x27;s Function</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.48426v1" target="_blank" rel="noopener noreferrer">[N20] Accretion modified quenched superradiance of black holes</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.50629v1" target="_blank" rel="noopener noreferrer">[N1] A Non-Parametric Test of the Cosmic Distance Duality Relation at High-Redshift Using Artificial Neural Network</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.50622v1" target="_blank" rel="noopener noreferrer">[N2] Reconstructing the Unseen Cosmic Web for Precision Gravitational-Wave Cosmology</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.51124v1" target="_blank" rel="noopener noreferrer">[N3] Primordial magnetic fields through the Reheating conductivity gap</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.49201v1" target="_blank" rel="noopener noreferrer">[N4] Stretched by the cosmic tides: oriented CMB lensing of cosmic voids from BOSS to DESI quasars</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.51003v1" target="_blank" rel="noopener noreferrer">[N5] Discrete teleparallel quantum cosmology</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.49192v1" target="_blank" rel="noopener noreferrer">[N6] Spectral Siren Cosmology with a Redshift Evolving Black Hole Mass Distribution</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.48375v1" target="_blank" rel="noopener noreferrer">[N7] Bootstrapping tensor non-Gaussianities from massive spinning fields during inflation</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.50936v1" target="_blank" rel="noopener noreferrer">[N8] Topological Freeze-in of Dark Matter</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.49415v1" target="_blank" rel="noopener noreferrer">[N9] WI2easy 2.0: Mathematica and Fortran programs for the primordial spectrum of warm inflation</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.49194v1" target="_blank" rel="noopener noreferrer">[N10] Gravitational production of Dark Radiation during Reheating</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.51198v1" target="_blank" rel="noopener noreferrer">[N11] Spherical reduction of five-dimensional Chern-Simons gravity with torsion: black holes, cosmology, and semiclassical backreaction</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.50940v1" target="_blank" rel="noopener noreferrer">[N12] What Does Thermodynamic Geometry Know About the Kerr Horizon?</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.50273v1" target="_blank" rel="noopener noreferrer">[N13] Critical relaxation and the source history of inflationary tracking</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.51178v1" target="_blank" rel="noopener noreferrer">[N14] Electromagnetic Fields on Kerr Black Holes I: Gauge Field Reconstruction</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.51146v1" target="_blank" rel="noopener noreferrer">[N15] Proof of the Belinski-Khalatnikov-Lifshitz conjecture</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.51066v1" target="_blank" rel="noopener noreferrer">[N16] Critical collapse of a massless scalar field in an effective theory for Bardeen black holes</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.51001v1" target="_blank" rel="noopener noreferrer">[N17] A Sharp Lower Compactness Bound and Rigidity for Static Spherical Shells</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.50928v1" target="_blank" rel="noopener noreferrer">[N18] Schwinger&#x27;s variational principle in affine theory of gravitation</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.50798v1" target="_blank" rel="noopener noreferrer">[N19] Entropy of Black Hole Singularities</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.49017v1" target="_blank" rel="noopener noreferrer">[N20] Cosmological large-scale structure: field-level forward model</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://www.prl.res.in/prl-eng/job_vacancies" target="_blank" rel="noopener noreferrer">[J1] PRL Job Vacancies and Fellowships: current cosmology, astrophysics, and physics opportunities page</a> <span>PRL Job Vacancies and Fellowships</span></li>
 <li><a href="https://www.tifr.res.in/daa/career.html" target="_blank" rel="noopener noreferrer">[J2] TIFR Astronomy and Astrophysics Careers: current cosmology, astrophysics, and physics opportunities page</a> <span>TIFR Astronomy and Astrophysics Careers</span></li>
 <li><a href="https://www.iucaa.in/en/opportunities" target="_blank" rel="noopener noreferrer">[J3] IUCAA Opportunities: current cosmology, astrophysics, and physics opportunities page</a> <span>IUCAA Opportunities</span></li>
