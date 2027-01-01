@@ -1,43 +1,42 @@
 ---
 layout: default
 title: "Cosmology Digest"
-date: 2027-01-01T12:58:48.331135+05:30
-summary: "Latest cosmology research and job opportunities for researchers and students."
-run_time_ist: "12:58PM"
+date: 2027-01-01T22:20:55.556027+05:30
+summary: "Latest research and opportunities in cosmology for researchers and students."
+run_time_ist: "10:20PM"
 ---
 
 <p class="site-link-wrap"><a class="site-link" href="{{ '/' | relative_url }}">Cosmology Brief</a></p>
 
-<h1 class="brief-run">Gemini Summary: 12:58PM</h1>
+<h1 class="brief-run">Gemini Summary: 10:20PM</h1>
 
 <hr class="brief-rule">
 
 <section class="digest-section">
 <h2>Cosmology News</h2>
 <ul class="digest-points">
-<li><p><strong>Topic:</strong> A non-parametric test of the cosmic distance duality relation at high redshift is presented using artificial neural networks and DES supernovae data.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.50629v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> &quot;Cosmic-web sirens&quot; are introduced to reconstruct the cosmic web for precision gravitational-wave cosmology, improving upon standard dark-siren analyses.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.50622v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Topic:</strong> Primordial magnetic fields are explored through the reheating conductivity gap, offering a probe of the early universe.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.51124v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> Primordial magnetic fields may be probed through the Reheating conductivity gap, offering insights into the early universe.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.51124v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> A non-parametric test using artificial neural networks assesses the cosmic distance duality relation at high redshifts with supernovae data.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.50629v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Topic:</strong> &quot;Cosmic-web sirens&quot; are introduced to reconstruct the cosmic web for precision gravitational-wave cosmology by utilizing redshifts from the three-dimensional cosmic web.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://arxiv.org/abs/2612.50622v1" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
 <section class="digest-section">
 <h2>Jobs and Fellowships</h2>
 <ul class="digest-points">
-<li><p><strong>Role/program:</strong> Joint TDLI–Sorbonne University Postdoctoral Fellowship in Particle Physics, Astroparticle Physics, Gravitation and Cosmology at Tsung-Dao Lee Institute.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3246017" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> Assistant Professor (Tenure Track) in Theoretical Particle Physics at Université de Montréal.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3248225" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Joint TDLI–Sorbonne University Postdoctoral Fellowship in Particle Physics, Astroparticle Physics, Gravitation and Cosmology.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3246017" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
+<li><p><strong>Role/program:</strong> Assistant Professor (Tenure Track) in Theoretical Particle Physics at U. Montreal.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3248225" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 <li><p><strong>Role/program:</strong> Postdoctoral Research Associate at Columbia University.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3246592" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 <li><p><strong>Role/program:</strong> PhD Positions in Theoretical Particle Physics at Aliah University, Kolkata, India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://inspirehep.net/jobs/3246563" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
-<li><p><strong>Role/program:</strong> PRL Job Vacancies and Fellowships: current cosmology, astrophysics, and physics opportunities page for India.</p><div class="source-row"><span class="source-label">Sources</span><a class="source-chip" href="https://www.prl.res.in/prl-eng/job_vacancies" target="_blank" rel="noopener noreferrer">↗ Source 1</a></div></li>
 </ul>
 </section>
 
 <details class="sources-considered">
 <summary>Sources considered</summary>
 <ul>
-<li><a href="https://arxiv.org/abs/2612.50629v1" target="_blank" rel="noopener noreferrer">[N1] A Non-Parametric Test of the Cosmic Distance Duality Relation at High-Redshift Using Artificial Neural Network</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.50622v1" target="_blank" rel="noopener noreferrer">[N2] Reconstructing the Unseen Cosmic Web for Precision Gravitational-Wave Cosmology</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.51124v1" target="_blank" rel="noopener noreferrer">[N3] Primordial magnetic fields through the Reheating conductivity gap</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.51124v1" target="_blank" rel="noopener noreferrer">[N1] Primordial magnetic fields through the Reheating conductivity gap</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.50629v1" target="_blank" rel="noopener noreferrer">[N2] A Non-Parametric Test of the Cosmic Distance Duality Relation at High-Redshift Using Artificial Neural Network</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.50622v1" target="_blank" rel="noopener noreferrer">[N3] Reconstructing the Unseen Cosmic Web for Precision Gravitational-Wave Cosmology</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.49201v1" target="_blank" rel="noopener noreferrer">[N4] Stretched by the cosmic tides: oriented CMB lensing of cosmic voids from BOSS to DESI quasars</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.51003v1" target="_blank" rel="noopener noreferrer">[N5] Discrete teleparallel quantum cosmology</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.49192v1" target="_blank" rel="noopener noreferrer">[N6] Spectral Siren Cosmology with a Redshift Evolving Black Hole Mass Distribution</a> <span>arXiv astro-ph.CO</span></li>
@@ -47,14 +46,14 @@ run_time_ist: "12:58PM"
 <li><a href="https://arxiv.org/abs/2612.49194v1" target="_blank" rel="noopener noreferrer">[N10] Gravitational production of Dark Radiation during Reheating</a> <span>arXiv astro-ph.CO</span></li>
 <li><a href="https://arxiv.org/abs/2612.51198v1" target="_blank" rel="noopener noreferrer">[N11] Spherical reduction of five-dimensional Chern-Simons gravity with torsion: black holes, cosmology, and semiclassical backreaction</a> <span>arXiv gr-qc Cosmology Search</span></li>
 <li><a href="https://arxiv.org/abs/2612.50940v1" target="_blank" rel="noopener noreferrer">[N12] What Does Thermodynamic Geometry Know About the Kerr Horizon?</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.50273v1" target="_blank" rel="noopener noreferrer">[N13] Critical relaxation and the source history of inflationary tracking</a> <span>arXiv astro-ph.CO</span></li>
-<li><a href="https://arxiv.org/abs/2612.51178v1" target="_blank" rel="noopener noreferrer">[N14] Electromagnetic Fields on Kerr Black Holes I: Gauge Field Reconstruction</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.51146v1" target="_blank" rel="noopener noreferrer">[N15] Proof of the Belinski-Khalatnikov-Lifshitz conjecture</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.51066v1" target="_blank" rel="noopener noreferrer">[N16] Critical collapse of a massless scalar field in an effective theory for Bardeen black holes</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.51001v1" target="_blank" rel="noopener noreferrer">[N17] A Sharp Lower Compactness Bound and Rigidity for Static Spherical Shells</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.50928v1" target="_blank" rel="noopener noreferrer">[N18] Schwinger&#x27;s variational principle in affine theory of gravitation</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.50798v1" target="_blank" rel="noopener noreferrer">[N19] Entropy of Black Hole Singularities</a> <span>arXiv gr-qc Cosmology Search</span></li>
-<li><a href="https://arxiv.org/abs/2612.49017v1" target="_blank" rel="noopener noreferrer">[N20] Cosmological large-scale structure: field-level forward model</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.51178v1" target="_blank" rel="noopener noreferrer">[N13] Electromagnetic Fields on Kerr Black Holes I: Gauge Field Reconstruction</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.51146v1" target="_blank" rel="noopener noreferrer">[N14] Proof of the Belinski-Khalatnikov-Lifshitz conjecture</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.51066v1" target="_blank" rel="noopener noreferrer">[N15] Critical collapse of a massless scalar field in an effective theory for Bardeen black holes</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.51001v1" target="_blank" rel="noopener noreferrer">[N16] A Sharp Lower Compactness Bound and Rigidity for Static Spherical Shells</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.50928v1" target="_blank" rel="noopener noreferrer">[N17] Schwinger&#x27;s variational principle in affine theory of gravitation</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.49017v1" target="_blank" rel="noopener noreferrer">[N18] Cosmological large-scale structure: field-level forward model</a> <span>arXiv astro-ph.CO</span></li>
+<li><a href="https://arxiv.org/abs/2612.51138v1" target="_blank" rel="noopener noreferrer">[N19] Topological Graviton Mass Generation and Chern-Simons Graviton Scattering Amplitudes</a> <span>arXiv gr-qc Cosmology Search</span></li>
+<li><a href="https://arxiv.org/abs/2612.51094v1" target="_blank" rel="noopener noreferrer">[N20] Auxiliary-Field Discretization of Four-Dimensional $R^2$ Regge Gravity: Variational Response and Lorentzian Dynamics</a> <span>arXiv gr-qc Cosmology Search</span></li>
 <li><a href="https://www.prl.res.in/prl-eng/job_vacancies" target="_blank" rel="noopener noreferrer">[J1] PRL Job Vacancies and Fellowships: current cosmology, astrophysics, and physics opportunities page</a> <span>PRL Job Vacancies and Fellowships</span></li>
 <li><a href="https://www.tifr.res.in/daa/career.html" target="_blank" rel="noopener noreferrer">[J2] TIFR Astronomy and Astrophysics Careers: current cosmology, astrophysics, and physics opportunities page</a> <span>TIFR Astronomy and Astrophysics Careers</span></li>
 <li><a href="https://www.iucaa.in/en/opportunities" target="_blank" rel="noopener noreferrer">[J3] IUCAA Opportunities: current cosmology, astrophysics, and physics opportunities page</a> <span>IUCAA Opportunities</span></li>
